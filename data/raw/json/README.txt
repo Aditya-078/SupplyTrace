@@ -1,0 +1,1 @@
+Place extracted openFDA JSON files here.

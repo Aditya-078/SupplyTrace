@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Raw datasets
+data/raw/json/*.json
+data/raw/pdf/*.pdf
+
+# Generated databases and indexes
+data/processed/*.db
+data/processed/*.db-*
+data/processed/*.npy
+data/processed/*.npz
+data/processed/*.pkl
+
+# Trained models
+models/*.joblib
+models/*.pt
+models/*.bin
+models/*.safetensors
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
