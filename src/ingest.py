@@ -15,6 +15,7 @@ import sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Iterable
+from classification.classifier import classify_document
 
 INGESTION_VERSION = "0.1.0"
 SUPPORTED = {".pdf", ".html", ".htm", ".csv", ".json", ".txt"}
@@ -22,6 +23,28 @@ SUPPORTED = {".pdf", ".html", ".htm", ".csv", ".json", ".txt"}
 
 def utc_now() -> str:
     return datetime.now(timezone.utc).isoformat()
+
+def normalize_date(value: str | None) -> str | None:
+
+    if value is None:
+        return None
+
+    value = str(value).strip()
+
+    if not value:
+        return None
+
+    for fmt in ("%Y%m%d", "%m/%d/%Y", "%Y-%m-%d"):
+        try:
+            return datetime.strptime(
+                value, fmt
+            ).strftime("%Y-%m-%d")
+        except ValueError:
+            continue
+
+    print(f"Warning: Unsupported publication date: {value}")
+
+    return None
 
 
 def sha256_text(value: str) -> str:
@@ -82,7 +105,22 @@ def make_document(
     text = clean_text(text)
     if not text:
         return None
-
+    
+    metadata = dict(metadata or {})
+    
+    if source_type == "auto":
+        classification = classify_document(text)
+    
+        source_type = classification["source_type"]
+    
+        metadata["classification"] = classification
+    else:
+        metadata["classification"] = {
+            "source_type": source_type,
+            "method": "manual",
+            "confidence": None
+        }
+    
     content_hash = sha256_text(text)
     stable_key = source_id or f"{path.as_posix()}::{content_hash}"
     document_id = sha256_text(f"{source_name}::{stable_key}")[:24]
@@ -98,7 +136,7 @@ def make_document(
         "file_format": path.suffix.lower().lstrip("."),
         "title": title,
         "text": text,
-        "published_at": published_at,
+        "published_at": normalize_date(published_at),
         "retrieved_at": utc_now(),
         "content_hash": content_hash,
         "metadata_json": json.dumps(metadata or {}, ensure_ascii=False, default=str),
@@ -391,6 +429,7 @@ def save_documents(db_path: Path, docs: Iterable[dict[str, Any]]) -> tuple[int, 
                 )
                 ON CONFLICT(document_id) DO UPDATE SET
                     source_id=excluded.source_id,
+                    source_type=excluded.source_type,
                     source_url=excluded.source_url,
                     title=excluded.title,
                     text=excluded.text,
@@ -415,7 +454,11 @@ def main() -> None:
     parser.add_argument("--input", required=True, help="File or directory to ingest")
     parser.add_argument("--db", default="data/processed/supplytrace.db")
     parser.add_argument("--source-name", default="Unknown source")
-    parser.add_argument("--source-type", default="general")
+    parser.add_argument(
+    "--source-type",
+    default="auto",
+    help="Document source type or auto for classification"
+    )
     parser.add_argument("--source-url", default=None)
     parser.add_argument("--jurisdiction", default=None)
     args = parser.parse_args()
