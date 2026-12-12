@@ -2,12 +2,23 @@
 import sqlite3
 import time
 import argparse
+import os
+
 from collections import Counter
 
 from extract_entities import extract_entities
 
+from processing_state import (
+    init_processing_state,
+    needs_processing,
+    mark_processed
+)
 
-DB_PATH = "data/processed/supplytrace.db"
+
+DB_PATH = os.environ.get(
+    "SUPPLYTRACE_DB",
+    "data/processed/supplytrace.db"
+)
 
 
 def normalize_text(text):
@@ -18,12 +29,17 @@ def normalize_text(text):
 def process_documents(limit=None):
 
     start_time = time.perf_counter()
+
     total_entities = 0
+    skipped = 0
+    processed = 0
+
     entity_counts = Counter()
 
     with sqlite3.connect(DB_PATH) as conn:
 
         conn.execute("PRAGMA foreign_keys = ON")
+        init_processing_state(conn)
 
         documents = []
 
@@ -37,7 +53,11 @@ def process_documents(limit=None):
         for source_type in source_types:
 
             query = """
-                SELECT document_id, title, text, source_type
+                SELECT document_id,
+                       title,
+                       text,
+                       source_type,
+                       content_hash
                 FROM documents
                 WHERE source_type = ?
                   AND duplicate_of IS NULL
@@ -56,11 +76,28 @@ def process_documents(limit=None):
                 conn.execute(query, params).fetchall()
             )
 
+        print("Database:", DB_PATH)
         print("Documents selected:", len(documents))
 
         for index, document in enumerate(documents, 1):
 
-            document_id, title, text, source_type = document
+            (
+                document_id,
+                title,
+                text,
+                source_type,
+                content_hash
+            ) = document
+
+            # Skip previously processed unchanged documents.
+            if not needs_processing(
+                conn,
+                document_id,
+                "entities",
+                content_hash
+            ):
+                skipped += 1
+                continue
 
             entities = extract_entities(text)
 
@@ -106,14 +143,28 @@ def process_documents(limit=None):
 
             total_entities += len(entities)
 
-            if limit is not None or index % 100 == 0:
+            # Record successful processing, including zero entities.
+            mark_processed(
+                conn,
+                document_id,
+                "entities",
+                content_hash
+            )
+
+            processed += 1
+
+            if (
+                limit is not None
+                or index % 100 == 0
+                or index == len(documents)
+            ):
                 print(
                     f"[{index}/{len(documents)}] "
                     f"{source_type} | "
                     f"{len(entities)} entities"
                 )
 
-            if index % 100 == 0:
+            if processed % 100 == 0:
                 conn.commit()
 
         conn.commit()
@@ -122,14 +173,17 @@ def process_documents(limit=None):
 
     print("\nEXTRACTION SUMMARY")
     print("=" * 50)
-    print("Documents processed:", len(documents))
+
+    print("Documents selected:", len(documents))
+    print("Documents processed:", processed)
+    print("Documents skipped:", skipped)
     print("Entities extracted:", total_entities)
     print(f"Processing time: {elapsed:.2f} seconds")
 
-    if documents:
+    if processed:
         print(
             f"Average time per document: "
-            f"{elapsed / len(documents):.4f} seconds"
+            f"{elapsed / processed:.4f} seconds"
         )
 
     print("\nENTITY DISTRIBUTION:")
@@ -152,7 +206,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "--all",
         action="store_true",
-        help="Process all nonduplicate documents",
+        help="Process all eligible nonduplicate documents",
     )
 
     args = parser.parse_args()

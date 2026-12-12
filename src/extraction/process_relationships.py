@@ -2,7 +2,7 @@
 import sqlite3
 import time
 import argparse
-
+import os
 from collections import Counter
 
 from extract_relationships import (
@@ -16,10 +16,16 @@ from extract_text_relationships import (
 from extract_dependency_relationships import (
     extract_dependency_relationships
 )
-
-
-DB_PATH = "data/processed/supplytrace.db"
-
+from processing_state import (
+    init_processing_state,
+    needs_processing,
+    mark_processed
+)
+import json
+DB_PATH = os.environ.get(
+    "SUPPLYTRACE_DB",
+    "data/processed/supplytrace.db"
+)
 
 INSERT_SQL = """
 INSERT INTO relationships (
@@ -72,6 +78,7 @@ def process_documents(limit=None):
     conn = sqlite3.connect(DB_PATH)
 
     conn.execute("PRAGMA foreign_keys = ON")
+    init_processing_state(conn)
 
     source_types = [
         "drug_recall",
@@ -87,7 +94,8 @@ def process_documents(limit=None):
             SELECT document_id,
                    source_type,
                    metadata_json,
-                   text
+                   text,
+                   content_hash
             FROM documents
             WHERE source_type = ?
               AND duplicate_of IS NULL
@@ -113,6 +121,8 @@ def process_documents(limit=None):
 
     total_generated = 0
     total_inserted = 0
+    processed =0
+    skipped = 0
 
     method_counts = Counter()
     predicate_counts = Counter()
@@ -122,7 +132,12 @@ def process_documents(limit=None):
 
         for i, row in enumerate(documents, start=1):
 
-            doc_id, source_type, metadata, text = row
+            doc_id, source_type, metadata, text, content_hash = row
+            if not needs_processing(
+                conn, doc_id, "relationships", content_hash
+            ):
+                skipped += 1
+                continue
 
             relationships = []
 
@@ -156,7 +171,10 @@ def process_documents(limit=None):
 
             # Method 3: Dependency extraction
 
-            if source_type == "regulatory_report":
+            if (
+                source_type == "regulatory_report"
+                or not json.loads(metadata or "{}").get("original_record")
+            ):
 
                 relationships.extend(
                     extract_dependency_relationships(
@@ -227,12 +245,20 @@ def process_documents(limit=None):
                         relationship["predicate"]
                     ] += 1
 
-                    source_counts[source_type] += 1
+                source_counts[source_type] += 1
+
+            mark_processed(
+                conn,
+                doc_id,
+                "relationships",
+                content_hash
+            )
+
+            processed += 1
 
             if i % 100 == 0:
 
                 conn.commit()
-
             if (
                 limit is not None
                 or i % 100 == 0
@@ -261,7 +287,9 @@ def process_documents(limit=None):
     print("\nFINAL RESULTS")
     print("=" * 70)
 
-    print("Documents processed:", len(documents))
+    print("Documents selected:", len(documents))
+    print("Documents processed:", processed)
+    print("Documents skipped:", skipped)
     print("Relationships generated:", total_generated)
     print("Relationships inserted:", total_inserted)
 
@@ -272,11 +300,11 @@ def process_documents(limit=None):
 
     print(f"Processing time: {elapsed:.2f} seconds")
 
-    if documents:
+    if processed:
 
         print(
             "Average time per document:",
-            f"{elapsed / len(documents):.4f} seconds"
+            f"{elapsed / processed:.4f} seconds"
         )
 
     print("\nEXTRACTION METHODS")

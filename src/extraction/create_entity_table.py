@@ -1,7 +1,10 @@
 
 import sqlite3
-
-DB_PATH = "data/processed/supplytrace.db"
+import os
+DB_PATH = os.environ.get(
+    "SUPPLYTRACE_DB",
+    "data/processed/supplytrace.db"
+)
 
 with sqlite3.connect(DB_PATH) as conn:
 

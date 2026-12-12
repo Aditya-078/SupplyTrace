@@ -5,9 +5,12 @@ import time
 from collections import Counter
 
 from transformers import AutoTokenizer
+import os
 
-
-DB_PATH = "data/processed/supplytrace.db"
+DB_PATH = os.environ.get(
+    "SUPPLYTRACE_DB",
+    "data/processed/supplytrace.db"
+)
 
 MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
 
@@ -186,7 +189,10 @@ def preview_chunks():
 
 import sqlite3
 
-DB_PATH = "data/processed/supplytrace.db"
+DB_PATH = os.environ.get(
+    "SUPPLYTRACE_DB",
+    "data/processed/supplytrace.db"
+)
 
 
 def create_chunk_table():
@@ -289,7 +295,10 @@ from transformers import AutoTokenizer
 
 
 
-DB_PATH = "data/processed/supplytrace.db"
+DB_PATH = os.environ.get(
+    "SUPPLYTRACE_DB",
+    "data/processed/supplytrace.db"
+)
 
 
 def process_chunks():
@@ -547,9 +556,17 @@ import torch
 from sentence_transformers import SentenceTransformer
 
 
-DB_PATH = "data/processed/supplytrace.db"
+DB_PATH = os.environ.get(
+    "SUPPLYTRACE_DB",
+    "data/processed/supplytrace.db"
+)
 
-OUTPUT_DIR = Path("data/processed/embeddings")
+OUTPUT_DIR = Path(
+    os.environ.get(
+        "SUPPLYTRACE_EMBEDDINGS",
+        "data/processed/embeddings"
+    )
+)
 
 MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
 

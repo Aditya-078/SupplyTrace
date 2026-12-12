@@ -29,14 +29,37 @@ def normalize_text(text):
 
 def find_entity(doc, token, expected_label):
 
+    # Method 1: Direct entity match.
     for entity in doc.ents:
 
         if (
             entity.start <= token.i < entity.end
             and entity.label_ == expected_label
         ):
-
             return entity
+
+    # Method 2: Resolve entities within the dependency subtree.
+    subtree_indices = {
+        child.i for child in token.subtree
+    }
+
+    candidates = []
+
+    for entity in doc.ents:
+
+        if entity.label_ != expected_label:
+            continue
+
+        entity_indices = set(
+            range(entity.start, entity.end)
+        )
+
+        if entity_indices.issubset(subtree_indices):
+            candidates.append(entity)
+
+    # Conservative fallback: accept only an unambiguous match.
+    if len(candidates) == 1:
+        return candidates[0]
 
     return None
 
