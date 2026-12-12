@@ -34,3 +34,5 @@ Thumbs.db
 
 # Logs
 *.log
+# Generated semantic index
+data/processed/embeddings/
