@@ -7,6 +7,10 @@ sys.path.insert(
 )
 
 from src.intent.classifier import IntentClassifier
+from src.reasoning.investigator import (
+    investigate,
+    decompose_query
+)
 
 from hybrid import HybridSearch
 from bm25 import get_document
@@ -85,6 +89,18 @@ def route_query(query):
 
 
 def intelligent_route(query, classifier):
+
+    plan = decompose_query(query)
+
+    if plan is not None:
+        return {
+            "intent": "multi_step",
+            "confidence": None,
+            "method": "investigation_rule",
+            "query": query,
+            "route": "multi_step"
+        }
+
 
     prediction = classifier.predict(query)
 
@@ -228,6 +244,7 @@ class AdaptiveSearch:
         self.hybrid = HybridSearch()
         self.classifier = IntentClassifier()
         self.last_routing = None
+        self.last_investigation = None
 
     def search(self, query, top_k=5):
 
@@ -239,8 +256,32 @@ class AdaptiveSearch:
 
         route = routing["route"]
 
-        if route in ("unsupported", "multi_step"):
+        self.last_investigation = None
+
+        if route == "unsupported":
             return route, []
+
+        if route == "multi_step":
+
+            self.last_investigation = investigate(query)
+
+            documents = {}
+
+            for step in self.last_investigation["steps"]:
+
+                for evidence in step["evidence"]:
+
+                    document_id = evidence["document_id"]
+
+                    if document_id not in documents:
+
+                        document = dict(
+                            get_document(document_id)
+                        )
+
+                        documents[document_id] = document
+
+            return route, list(documents.values())
 
         if route == "bm25":
 
