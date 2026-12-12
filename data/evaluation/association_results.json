@@ -1,0 +1,750 @@
+{
+  "evaluation_type": "development_validation",
+  "investigations": [
+    {
+      "query": "Find shortages for the drug recalled in D-0250-2021",
+      "verification": {
+        "checked": 7,
+        "supported": 7,
+        "unverified": 0,
+        "checks": [
+          {
+            "claim": "Accord Healthcare, Inc. was the recalling firm for D-0250-2021.",
+            "document_id": "b2366fb251198f9dc5220714",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 1,
+            "task": "retrieve_recall_relationships",
+            "input": "D-0250-2021",
+            "field": "recalling_firm",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "Recall D-0250-2021 concerns GLYCOPYRROLATE.",
+            "document_id": "b2366fb251198f9dc5220714",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 1,
+            "task": "retrieve_recall_relationships",
+            "input": "D-0250-2021",
+            "field": "openfda.generic_name",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "Recall D-0250-2021 concerns Glycopyrrolate Injection.",
+            "document_id": "b2366fb251198f9dc5220714",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 1,
+            "task": "retrieve_recall_relationships",
+            "input": "D-0250-2021",
+            "field": "product_description",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "The drug_shortage record concerns Glycopyrrolate Injection.",
+            "document_id": "0ddc75d909716edbf7b5badb",
+            "source_url": "https://open.fda.gov/apis/drug/drugshortages/",
+            "step": 2,
+            "task": "retrieve_drug_shortages",
+            "input": "Glycopyrrolate Injection",
+            "field": "generic_name",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "The drug_shortage record concerns Glycopyrrolate Injection.",
+            "document_id": "78fbc6ef8b24bfd1cba22a40",
+            "source_url": "https://open.fda.gov/apis/drug/drugshortages/",
+            "step": 2,
+            "task": "retrieve_drug_shortages",
+            "input": "Glycopyrrolate Injection",
+            "field": "generic_name",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "The drug_shortage record concerns Glycopyrrolate Injection.",
+            "document_id": "79df25db86be684d0f4e021c",
+            "source_url": "https://open.fda.gov/apis/drug/drugshortages/",
+            "step": 2,
+            "task": "retrieve_drug_shortages",
+            "input": "Glycopyrrolate Injection",
+            "field": "generic_name",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "The drug_shortage record concerns Glycopyrrolate Injection.",
+            "document_id": "c7b0352bccd5bbf0902e7944",
+            "source_url": "https://open.fda.gov/apis/drug/drugshortages/",
+            "step": 2,
+            "task": "retrieve_drug_shortages",
+            "input": "Glycopyrrolate Injection",
+            "field": "generic_name",
+            "method": "original_record_check",
+            "status": "supported"
+          }
+        ]
+      },
+      "latency_ms": 16.53190000070026
+    },
+    {
+      "query": "Find other recalls by the company responsible for D-0232-2019",
+      "verification": {
+        "checked": 18,
+        "supported": 18,
+        "unverified": 0,
+        "checks": [
+          {
+            "claim": "Qualgen, LLC was the recalling firm for D-0232-2019.",
+            "document_id": "000819fd31077fbafac356a4",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 1,
+            "task": "retrieve_recall_relationships",
+            "input": "D-0232-2019",
+            "field": "recalling_firm",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "Recall D-0232-2019 concerns Testosterone.",
+            "document_id": "000819fd31077fbafac356a4",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 1,
+            "task": "retrieve_recall_relationships",
+            "input": "D-0232-2019",
+            "field": "product_description",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "Recall D-0517-2025 is associated with Qualgen, LLC.",
+            "document_id": "2b45048a03b7375ca4623e3f",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 2,
+            "task": "retrieve_other_company_recalls",
+            "input": "Qualgen, LLC",
+            "field": "recalling_firm",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "Recall D-0237-2019 is associated with Qualgen, LLC.",
+            "document_id": "1ee29cbcce6e0d9741ad51c5",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 2,
+            "task": "retrieve_other_company_recalls",
+            "input": "Qualgen, LLC",
+            "field": "recalling_firm",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "Recall D-0230-2019 is associated with Qualgen, LLC.",
+            "document_id": "1f9050a9d93a467d6a029ef8",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 2,
+            "task": "retrieve_other_company_recalls",
+            "input": "Qualgen, LLC",
+            "field": "recalling_firm",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "Recall D-0234-2019 is associated with Qualgen, LLC.",
+            "document_id": "2d5506019b5aa39476f7be42",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 2,
+            "task": "retrieve_other_company_recalls",
+            "input": "Qualgen, LLC",
+            "field": "recalling_firm",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "Recall D-0231-2019 is associated with Qualgen, LLC.",
+            "document_id": "2e86a2db3b7d7958e411b2c8",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 2,
+            "task": "retrieve_other_company_recalls",
+            "input": "Qualgen, LLC",
+            "field": "recalling_firm",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "Recall D-0233-2019 is associated with Qualgen, LLC.",
+            "document_id": "37c98019f9b22a72b2ace32c",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 2,
+            "task": "retrieve_other_company_recalls",
+            "input": "Qualgen, LLC",
+            "field": "recalling_firm",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "Recall D-0228-2019 is associated with Qualgen, LLC.",
+            "document_id": "3a033c1c74fe8e2853326bda",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 2,
+            "task": "retrieve_other_company_recalls",
+            "input": "Qualgen, LLC",
+            "field": "recalling_firm",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "Recall D-0227-2019 is associated with Qualgen, LLC.",
+            "document_id": "3d8f599995f5e7158703d2c8",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 2,
+            "task": "retrieve_other_company_recalls",
+            "input": "Qualgen, LLC",
+            "field": "recalling_firm",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "Recall D-0238-2019 is associated with Qualgen, LLC.",
+            "document_id": "79586ece6a5c890af49780d7",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 2,
+            "task": "retrieve_other_company_recalls",
+            "input": "Qualgen, LLC",
+            "field": "recalling_firm",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "Recall D-0235-2019 is associated with Qualgen, LLC.",
+            "document_id": "93c582728989d0a9534d2b15",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 2,
+            "task": "retrieve_other_company_recalls",
+            "input": "Qualgen, LLC",
+            "field": "recalling_firm",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "Recall D-0229-2019 is associated with Qualgen, LLC.",
+            "document_id": "95be3643d6526f012d7c1abc",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 2,
+            "task": "retrieve_other_company_recalls",
+            "input": "Qualgen, LLC",
+            "field": "recalling_firm",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "Recall D-0226-2019 is associated with Qualgen, LLC.",
+            "document_id": "9de71c5fdde155e8025ff664",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 2,
+            "task": "retrieve_other_company_recalls",
+            "input": "Qualgen, LLC",
+            "field": "recalling_firm",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "Recall D-0236-2019 is associated with Qualgen, LLC.",
+            "document_id": "acb873ac904af37f9a4b6abe",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 2,
+            "task": "retrieve_other_company_recalls",
+            "input": "Qualgen, LLC",
+            "field": "recalling_firm",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "Recall D-0225-2019 is associated with Qualgen, LLC.",
+            "document_id": "f306072ef71333a9297966a3",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 2,
+            "task": "retrieve_other_company_recalls",
+            "input": "Qualgen, LLC",
+            "field": "recalling_firm",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "Recall D-0893-2018 is associated with Qualgen, LLC.",
+            "document_id": "a418627cf1f4d4370ce7a015",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 2,
+            "task": "retrieve_other_company_recalls",
+            "input": "Qualgen, LLC",
+            "field": "recalling_firm",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "Recall D-0892-2018 is associated with Qualgen, LLC.",
+            "document_id": "ea2cacb03c6c9006e91ba35a",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 2,
+            "task": "retrieve_other_company_recalls",
+            "input": "Qualgen, LLC",
+            "field": "recalling_firm",
+            "method": "original_record_check",
+            "status": "supported"
+          }
+        ]
+      },
+      "latency_ms": 49.2965000012191
+    },
+    {
+      "query": "Find recalls and shortages for Glycopyrrolate Injection",
+      "verification": {
+        "checked": 21,
+        "supported": 21,
+        "unverified": 0,
+        "checks": [
+          {
+            "claim": "The drug_recall record concerns Glycopyrrolate Injection.",
+            "document_id": "9f846f9a1bef06a610d8fe1d",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 1,
+            "task": "retrieve_drug_recalls",
+            "input": "Glycopyrrolate Injection",
+            "field": "product_description",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "The drug_recall record concerns Glycopyrrolate Injection.",
+            "document_id": "6e0de439a1d6e85b09a3e690",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 1,
+            "task": "retrieve_drug_recalls",
+            "input": "Glycopyrrolate Injection",
+            "field": "product_description",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "The drug_recall record concerns Glycopyrrolate Injection.",
+            "document_id": "49e9734fa1f28ca4ad9a5bd1",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 1,
+            "task": "retrieve_drug_recalls",
+            "input": "Glycopyrrolate Injection",
+            "field": "product_description",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "The drug_recall record concerns Glycopyrrolate Injection.",
+            "document_id": "b9beb9da2c2250d66bc145d6",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 1,
+            "task": "retrieve_drug_recalls",
+            "input": "Glycopyrrolate Injection",
+            "field": "product_description",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "The drug_recall record concerns Glycopyrrolate Injection.",
+            "document_id": "babdd2d0d9c6efb713ceebf8",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 1,
+            "task": "retrieve_drug_recalls",
+            "input": "Glycopyrrolate Injection",
+            "field": "product_description",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "The drug_recall record concerns Glycopyrrolate Injection.",
+            "document_id": "d5e2ec7426f3edc561f35279",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 1,
+            "task": "retrieve_drug_recalls",
+            "input": "Glycopyrrolate Injection",
+            "field": "product_description",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "The drug_recall record concerns Glycopyrrolate Injection.",
+            "document_id": "8bf2c6c31d2bc3381685f4f4",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 1,
+            "task": "retrieve_drug_recalls",
+            "input": "Glycopyrrolate Injection",
+            "field": "product_description",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "The drug_recall record concerns Glycopyrrolate Injection.",
+            "document_id": "a8ce0d890d800fe048f8429a",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 1,
+            "task": "retrieve_drug_recalls",
+            "input": "Glycopyrrolate Injection",
+            "field": "product_description",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "The drug_recall record concerns Glycopyrrolate Injection.",
+            "document_id": "aced11cd801e0928e1a01856",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 1,
+            "task": "retrieve_drug_recalls",
+            "input": "Glycopyrrolate Injection",
+            "field": "product_description",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "The drug_recall record concerns Glycopyrrolate Injection.",
+            "document_id": "fe444c9b6c9894b3953c69b2",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 1,
+            "task": "retrieve_drug_recalls",
+            "input": "Glycopyrrolate Injection",
+            "field": "product_description",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "The drug_recall record concerns Glycopyrrolate Injection.",
+            "document_id": "2aa405fd0437b2c4b920fb21",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 1,
+            "task": "retrieve_drug_recalls",
+            "input": "Glycopyrrolate Injection",
+            "field": "product_description",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "The drug_recall record concerns Glycopyrrolate Injection.",
+            "document_id": "b2366fb251198f9dc5220714",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 1,
+            "task": "retrieve_drug_recalls",
+            "input": "Glycopyrrolate Injection",
+            "field": "product_description",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "The drug_recall record concerns Glycopyrrolate Injection.",
+            "document_id": "728175d5d788e0e1efc49b24",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 1,
+            "task": "retrieve_drug_recalls",
+            "input": "Glycopyrrolate Injection",
+            "field": "product_description",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "The drug_recall record concerns Glycopyrrolate Injection.",
+            "document_id": "4a1c1b0f6ac206be42db0c80",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 1,
+            "task": "retrieve_drug_recalls",
+            "input": "Glycopyrrolate Injection",
+            "field": "product_description",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "The drug_recall record concerns Glycopyrrolate Injection.",
+            "document_id": "792eb0ad73db36feb24a00c0",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 1,
+            "task": "retrieve_drug_recalls",
+            "input": "Glycopyrrolate Injection",
+            "field": "product_description",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "The drug_recall record concerns Glycopyrrolate Injection.",
+            "document_id": "ec84f020053e117d5d5af14f",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 1,
+            "task": "retrieve_drug_recalls",
+            "input": "Glycopyrrolate Injection",
+            "field": "product_description",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "The drug_recall record concerns Glycopyrrolate Injection.",
+            "document_id": "4d4a202545e785ee044114a4",
+            "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+            "step": 1,
+            "task": "retrieve_drug_recalls",
+            "input": "Glycopyrrolate Injection",
+            "field": "product_description",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "The drug_shortage record concerns Glycopyrrolate Injection.",
+            "document_id": "0ddc75d909716edbf7b5badb",
+            "source_url": "https://open.fda.gov/apis/drug/drugshortages/",
+            "step": 2,
+            "task": "retrieve_drug_shortages",
+            "input": "Glycopyrrolate Injection",
+            "field": "generic_name",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "The drug_shortage record concerns Glycopyrrolate Injection.",
+            "document_id": "78fbc6ef8b24bfd1cba22a40",
+            "source_url": "https://open.fda.gov/apis/drug/drugshortages/",
+            "step": 2,
+            "task": "retrieve_drug_shortages",
+            "input": "Glycopyrrolate Injection",
+            "field": "generic_name",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "The drug_shortage record concerns Glycopyrrolate Injection.",
+            "document_id": "79df25db86be684d0f4e021c",
+            "source_url": "https://open.fda.gov/apis/drug/drugshortages/",
+            "step": 2,
+            "task": "retrieve_drug_shortages",
+            "input": "Glycopyrrolate Injection",
+            "field": "generic_name",
+            "method": "original_record_check",
+            "status": "supported"
+          },
+          {
+            "claim": "The drug_shortage record concerns Glycopyrrolate Injection.",
+            "document_id": "c7b0352bccd5bbf0902e7944",
+            "source_url": "https://open.fda.gov/apis/drug/drugshortages/",
+            "step": 2,
+            "task": "retrieve_drug_shortages",
+            "input": "Glycopyrrolate Injection",
+            "field": "generic_name",
+            "method": "original_record_check",
+            "status": "supported"
+          }
+        ]
+      },
+      "latency_ms": 71.58390000040527
+    }
+  ],
+  "negative_control_passed": true,
+  "negative_control": {
+    "checked": 18,
+    "supported": 1,
+    "unverified": 17,
+    "checks": [
+      {
+        "claim": "Incorrect Pharma Ltd was the recalling firm for D-0232-2019.",
+        "document_id": "000819fd31077fbafac356a4",
+        "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+        "step": 1,
+        "task": "retrieve_recall_relationships",
+        "input": "D-0232-2019",
+        "field": null,
+        "method": "original_record_check",
+        "status": "unverified"
+      },
+      {
+        "claim": "Recall D-0232-2019 concerns Testosterone.",
+        "document_id": "000819fd31077fbafac356a4",
+        "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+        "step": 1,
+        "task": "retrieve_recall_relationships",
+        "input": "D-0232-2019",
+        "field": "product_description",
+        "method": "original_record_check",
+        "status": "supported"
+      },
+      {
+        "claim": "Recall D-0517-2025 is associated with Qualgen, LLC.",
+        "document_id": "2b45048a03b7375ca4623e3f",
+        "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+        "step": 2,
+        "task": "retrieve_other_company_recalls",
+        "input": "Qualgen, LLC",
+        "field": null,
+        "method": "original_record_check",
+        "status": "unverified"
+      },
+      {
+        "claim": "Recall D-0237-2019 is associated with Qualgen, LLC.",
+        "document_id": "1ee29cbcce6e0d9741ad51c5",
+        "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+        "step": 2,
+        "task": "retrieve_other_company_recalls",
+        "input": "Qualgen, LLC",
+        "field": null,
+        "method": "original_record_check",
+        "status": "unverified"
+      },
+      {
+        "claim": "Recall D-0230-2019 is associated with Qualgen, LLC.",
+        "document_id": "1f9050a9d93a467d6a029ef8",
+        "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+        "step": 2,
+        "task": "retrieve_other_company_recalls",
+        "input": "Qualgen, LLC",
+        "field": null,
+        "method": "original_record_check",
+        "status": "unverified"
+      },
+      {
+        "claim": "Recall D-0234-2019 is associated with Qualgen, LLC.",
+        "document_id": "2d5506019b5aa39476f7be42",
+        "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+        "step": 2,
+        "task": "retrieve_other_company_recalls",
+        "input": "Qualgen, LLC",
+        "field": null,
+        "method": "original_record_check",
+        "status": "unverified"
+      },
+      {
+        "claim": "Recall D-0231-2019 is associated with Qualgen, LLC.",
+        "document_id": "2e86a2db3b7d7958e411b2c8",
+        "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+        "step": 2,
+        "task": "retrieve_other_company_recalls",
+        "input": "Qualgen, LLC",
+        "field": null,
+        "method": "original_record_check",
+        "status": "unverified"
+      },
+      {
+        "claim": "Recall D-0233-2019 is associated with Qualgen, LLC.",
+        "document_id": "37c98019f9b22a72b2ace32c",
+        "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+        "step": 2,
+        "task": "retrieve_other_company_recalls",
+        "input": "Qualgen, LLC",
+        "field": null,
+        "method": "original_record_check",
+        "status": "unverified"
+      },
+      {
+        "claim": "Recall D-0228-2019 is associated with Qualgen, LLC.",
+        "document_id": "3a033c1c74fe8e2853326bda",
+        "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+        "step": 2,
+        "task": "retrieve_other_company_recalls",
+        "input": "Qualgen, LLC",
+        "field": null,
+        "method": "original_record_check",
+        "status": "unverified"
+      },
+      {
+        "claim": "Recall D-0227-2019 is associated with Qualgen, LLC.",
+        "document_id": "3d8f599995f5e7158703d2c8",
+        "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+        "step": 2,
+        "task": "retrieve_other_company_recalls",
+        "input": "Qualgen, LLC",
+        "field": null,
+        "method": "original_record_check",
+        "status": "unverified"
+      },
+      {
+        "claim": "Recall D-0238-2019 is associated with Qualgen, LLC.",
+        "document_id": "79586ece6a5c890af49780d7",
+        "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+        "step": 2,
+        "task": "retrieve_other_company_recalls",
+        "input": "Qualgen, LLC",
+        "field": null,
+        "method": "original_record_check",
+        "status": "unverified"
+      },
+      {
+        "claim": "Recall D-0235-2019 is associated with Qualgen, LLC.",
+        "document_id": "93c582728989d0a9534d2b15",
+        "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+        "step": 2,
+        "task": "retrieve_other_company_recalls",
+        "input": "Qualgen, LLC",
+        "field": null,
+        "method": "original_record_check",
+        "status": "unverified"
+      },
+      {
+        "claim": "Recall D-0229-2019 is associated with Qualgen, LLC.",
+        "document_id": "95be3643d6526f012d7c1abc",
+        "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+        "step": 2,
+        "task": "retrieve_other_company_recalls",
+        "input": "Qualgen, LLC",
+        "field": null,
+        "method": "original_record_check",
+        "status": "unverified"
+      },
+      {
+        "claim": "Recall D-0226-2019 is associated with Qualgen, LLC.",
+        "document_id": "9de71c5fdde155e8025ff664",
+        "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+        "step": 2,
+        "task": "retrieve_other_company_recalls",
+        "input": "Qualgen, LLC",
+        "field": null,
+        "method": "original_record_check",
+        "status": "unverified"
+      },
+      {
+        "claim": "Recall D-0236-2019 is associated with Qualgen, LLC.",
+        "document_id": "acb873ac904af37f9a4b6abe",
+        "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+        "step": 2,
+        "task": "retrieve_other_company_recalls",
+        "input": "Qualgen, LLC",
+        "field": null,
+        "method": "original_record_check",
+        "status": "unverified"
+      },
+      {
+        "claim": "Recall D-0225-2019 is associated with Qualgen, LLC.",
+        "document_id": "f306072ef71333a9297966a3",
+        "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+        "step": 2,
+        "task": "retrieve_other_company_recalls",
+        "input": "Qualgen, LLC",
+        "field": null,
+        "method": "original_record_check",
+        "status": "unverified"
+      },
+      {
+        "claim": "Recall D-0893-2018 is associated with Qualgen, LLC.",
+        "document_id": "a418627cf1f4d4370ce7a015",
+        "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+        "step": 2,
+        "task": "retrieve_other_company_recalls",
+        "input": "Qualgen, LLC",
+        "field": null,
+        "method": "original_record_check",
+        "status": "unverified"
+      },
+      {
+        "claim": "Recall D-0892-2018 is associated with Qualgen, LLC.",
+        "document_id": "ea2cacb03c6c9006e91ba35a",
+        "source_url": "https://open.fda.gov/apis/drug/enforcement/",
+        "step": 2,
+        "task": "retrieve_other_company_recalls",
+        "input": "Qualgen, LLC",
+        "field": null,
+        "method": "original_record_check",
+        "status": "unverified"
+      }
+    ]
+  }
+}

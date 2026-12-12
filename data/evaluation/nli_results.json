@@ -1,0 +1,57 @@
+{
+  "model": "cross-encoder/nli-deberta-v3-small",
+  "parameters": 141897219,
+  "model_size_mib": 541.29,
+  "initial_download_and_loading_seconds": 102.29,
+  "confidence_threshold": 0.8,
+  "threshold_calibrated": false,
+  "evaluation_type": "development_validation",
+  "smoke_test": {
+    "passed": 3,
+    "total": 3,
+    "entailment_confidence": 0.9912,
+    "contradiction_confidence": 0.9859,
+    "neutral_confidence": 0.9988
+  },
+  "scope_validation": {
+    "passed": 6,
+    "total": 6,
+    "nli_calls": 2,
+    "nli_calls_avoided": 4,
+    "first_inference_ms": 291.13,
+    "second_inference_ms": 18.65,
+    "scope_only_ms": 0.02
+  },
+  "real_document_cases": [
+    {
+      "drug": "Dexmedetomidine Hydrochloride Injection",
+      "document_a": "e519b05f8e49f9e0e99985f3",
+      "document_b": "f884d252d86e30c3c8d4ee96",
+      "ndc": "83634-600-02",
+      "similarity": 0.9589,
+      "raw_nli": "contradiction",
+      "confidence": 0.9981372356414795,
+      "final_status": "status_ambiguity",
+      "latency_ms": 311.23
+    },
+    {
+      "drug": "Bupivacaine Hydrochloride Injection",
+      "document_a": "2cff464d8acf6c121549ffec",
+      "document_b": "8423dfcac867b6f27b236844",
+      "ndc": "71288-723-52",
+      "similarity": 0.9506,
+      "raw_nli": "contradiction",
+      "confidence": 0.9975069165229797,
+      "final_status": "status_ambiguity",
+      "latency_ms": 13.36
+    }
+  ],
+  "limitations": [
+    "Small development test set",
+    "Exact scope matching",
+    "Uncalibrated confidence threshold",
+    "Effective temporal intervals unavailable",
+    "Domain rule specific to observed FDA status pair",
+    "No independent contradiction benchmark yet"
+  ]
+}

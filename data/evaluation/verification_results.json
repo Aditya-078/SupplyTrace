@@ -1,0 +1,263 @@
+{
+  "evaluation_type": "development_regression",
+  "baseline_accuracy": 0.6,
+  "improved_accuracy": 1.0,
+  "passed": 5,
+  "total": 5,
+  "results": [
+    {
+      "test": "Correct claim",
+      "expected": "supported",
+      "predicted": "supported",
+      "passed": true,
+      "latency_ms": 364.5274000009522,
+      "verification": {
+        "claim": "Recall D-0232-2019 was classified as Class II.",
+        "status": "supported",
+        "checks": [
+          {
+            "document_id": "test_document_001",
+            "source_url": null,
+            "label": "neutral",
+            "confidence": 0.9900810122489929,
+            "method": "nli",
+            "evidence": "Recall D-0232-2019 was classified as Class II. The recalling firm was Qualgen LLC. The reason for recall was Lack of Assurance of Sterility."
+          },
+          {
+            "document_id": "test_document_001",
+            "source_url": null,
+            "label": "entailment",
+            "confidence": null,
+            "method": "exact_match",
+            "evidence": "Recall D-0232-2019 was classified as Class II."
+          },
+          {
+            "document_id": "test_document_001",
+            "source_url": null,
+            "label": "neutral",
+            "confidence": 0.9859536290168762,
+            "method": "nli",
+            "evidence": "The recalling firm was Qualgen LLC."
+          },
+          {
+            "document_id": "test_document_001",
+            "source_url": null,
+            "label": "neutral",
+            "confidence": 0.9980973601341248,
+            "method": "nli",
+            "evidence": "The reason for recall was Lack of Assurance of Sterility."
+          }
+        ],
+        "supporting_sources": [
+          {
+            "document_id": "test_document_001",
+            "source_url": null,
+            "label": "entailment",
+            "confidence": null,
+            "method": "exact_match",
+            "evidence": "Recall D-0232-2019 was classified as Class II."
+          }
+        ],
+        "contradicting_sources": []
+      }
+    },
+    {
+      "test": "Incorrect claim",
+      "expected": "contradicted",
+      "predicted": "contradicted",
+      "passed": true,
+      "latency_ms": 97.71520000140299,
+      "verification": {
+        "claim": "Recall D-0232-2019 was classified as Class I.",
+        "status": "contradicted",
+        "checks": [
+          {
+            "document_id": "test_document_001",
+            "source_url": null,
+            "label": "contradiction",
+            "confidence": 0.9946771860122681,
+            "method": "nli",
+            "evidence": "Recall D-0232-2019 was classified as Class II. The recalling firm was Qualgen LLC. The reason for recall was Lack of Assurance of Sterility."
+          },
+          {
+            "document_id": "test_document_001",
+            "source_url": null,
+            "label": "contradiction",
+            "confidence": 0.9859141111373901,
+            "method": "nli",
+            "evidence": "Recall D-0232-2019 was classified as Class II."
+          },
+          {
+            "document_id": "test_document_001",
+            "source_url": null,
+            "label": "contradiction",
+            "confidence": 0.729383111000061,
+            "method": "nli",
+            "evidence": "The recalling firm was Qualgen LLC."
+          },
+          {
+            "document_id": "test_document_001",
+            "source_url": null,
+            "label": "neutral",
+            "confidence": 0.9949713945388794,
+            "method": "nli",
+            "evidence": "The reason for recall was Lack of Assurance of Sterility."
+          }
+        ],
+        "supporting_sources": [],
+        "contradicting_sources": [
+          {
+            "document_id": "test_document_001",
+            "source_url": null,
+            "label": "contradiction",
+            "confidence": 0.9946771860122681,
+            "method": "nli",
+            "evidence": "Recall D-0232-2019 was classified as Class II. The recalling firm was Qualgen LLC. The reason for recall was Lack of Assurance of Sterility."
+          },
+          {
+            "document_id": "test_document_001",
+            "source_url": null,
+            "label": "contradiction",
+            "confidence": 0.9859141111373901,
+            "method": "nli",
+            "evidence": "Recall D-0232-2019 was classified as Class II."
+          }
+        ]
+      }
+    },
+    {
+      "test": "Unsupported claim",
+      "expected": "unverified",
+      "predicted": "unverified",
+      "passed": true,
+      "latency_ms": 72.20249999954831,
+      "verification": {
+        "claim": "The recalled drug is currently in shortage.",
+        "status": "unverified",
+        "checks": [
+          {
+            "document_id": "test_document_001",
+            "source_url": null,
+            "label": "neutral",
+            "confidence": 0.9974942207336426,
+            "method": "nli",
+            "evidence": "Recall D-0232-2019 was classified as Class II. The recalling firm was Qualgen LLC. The reason for recall was Lack of Assurance of Sterility."
+          },
+          {
+            "document_id": "test_document_001",
+            "source_url": null,
+            "label": "neutral",
+            "confidence": 0.9989074468612671,
+            "method": "nli",
+            "evidence": "Recall D-0232-2019 was classified as Class II."
+          },
+          {
+            "document_id": "test_document_001",
+            "source_url": null,
+            "label": "neutral",
+            "confidence": 0.9984808564186096,
+            "method": "nli",
+            "evidence": "The recalling firm was Qualgen LLC."
+          },
+          {
+            "document_id": "test_document_001",
+            "source_url": null,
+            "label": "neutral",
+            "confidence": 0.9969927072525024,
+            "method": "nli",
+            "evidence": "The reason for recall was Lack of Assurance of Sterility."
+          }
+        ],
+        "supporting_sources": [],
+        "contradicting_sources": []
+      }
+    },
+    {
+      "test": "Missing evidence",
+      "expected": "insufficient_evidence",
+      "predicted": "insufficient_evidence",
+      "passed": true,
+      "latency_ms": 0.005300000339047983,
+      "verification": {
+        "claim": "Recall D-0232-2019 was classified as Class II.",
+        "status": "insufficient_evidence",
+        "checks": [],
+        "supporting_sources": [],
+        "contradicting_sources": []
+      }
+    },
+    {
+      "test": "Conflicting evidence",
+      "expected": "conflicting_evidence",
+      "predicted": "conflicting_evidence",
+      "passed": true,
+      "latency_ms": 76.06469999882393,
+      "verification": {
+        "claim": "Recall D-0232-2019 was classified as Class II.",
+        "status": "conflicting_evidence",
+        "checks": [
+          {
+            "document_id": "test_document_001",
+            "source_url": null,
+            "label": "neutral",
+            "confidence": 0.9900810122489929,
+            "method": "nli",
+            "evidence": "Recall D-0232-2019 was classified as Class II. The recalling firm was Qualgen LLC. The reason for recall was Lack of Assurance of Sterility."
+          },
+          {
+            "document_id": "test_document_001",
+            "source_url": null,
+            "label": "entailment",
+            "confidence": null,
+            "method": "exact_match",
+            "evidence": "Recall D-0232-2019 was classified as Class II."
+          },
+          {
+            "document_id": "test_document_001",
+            "source_url": null,
+            "label": "neutral",
+            "confidence": 0.9859536290168762,
+            "method": "nli",
+            "evidence": "The recalling firm was Qualgen LLC."
+          },
+          {
+            "document_id": "test_document_001",
+            "source_url": null,
+            "label": "neutral",
+            "confidence": 0.9980973601341248,
+            "method": "nli",
+            "evidence": "The reason for recall was Lack of Assurance of Sterility."
+          },
+          {
+            "document_id": "synthetic_conflict",
+            "source_url": null,
+            "label": "contradiction",
+            "confidence": 0.9936249256134033,
+            "method": "nli",
+            "evidence": "Recall D-0232-2019 was classified as Class I."
+          }
+        ],
+        "supporting_sources": [
+          {
+            "document_id": "test_document_001",
+            "source_url": null,
+            "label": "entailment",
+            "confidence": null,
+            "method": "exact_match",
+            "evidence": "Recall D-0232-2019 was classified as Class II."
+          }
+        ],
+        "contradicting_sources": [
+          {
+            "document_id": "synthetic_conflict",
+            "source_url": null,
+            "label": "contradiction",
+            "confidence": 0.9936249256134033,
+            "method": "nli",
+            "evidence": "Recall D-0232-2019 was classified as Class I."
+          }
+        ]
+      }
+    }
+  ]
+}

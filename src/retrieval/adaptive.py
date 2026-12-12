@@ -12,6 +12,14 @@ from src.reasoning.investigator import (
     decompose_query
 )
 
+import sys
+from pathlib import Path
+
+retrieval_dir = str(Path(__file__).resolve().parent)
+
+if retrieval_dir not in sys.path:
+    sys.path.insert(0, retrieval_dir)
+
 from hybrid import HybridSearch
 from bm25 import get_document
 from structured import search_relationships, search_temporal
@@ -163,6 +171,28 @@ def intelligent_route(query, classifier):
                 })
 
                 return routing
+
+    # Domain-specific definition questions.
+    if (
+        re.search(
+            r"\b(?:what is|what are|define|definition of|explain)\b",
+            text
+        )
+        and re.search(
+            r"\b(?:drug shortages?|drug recalls?|meaningful disruption|"
+            r"pharmaceutical shortages?|recall classification)\b",
+            text
+        )
+    ):
+
+        routing.update({
+            "intent": "semantic_search",
+            "route": "hybrid",
+            "method": "domain_definition_rule",
+            "confidence": None
+        })
+
+        return routing
 
     if intent == "unsupported":
 
