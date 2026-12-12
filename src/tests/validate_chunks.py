@@ -1,8 +1,11 @@
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src" / "retrieval"))
 
 import sqlite3
 import time
 
-from chunk_documents import (
+from indexing import (
     chunk_document,
     MODEL_NAME,
     CHUNK_SIZE,

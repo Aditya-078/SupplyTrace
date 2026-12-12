@@ -1,3 +1,4 @@
+from indexing import DB_PATH, OUTPUT_DIR, MODEL_NAME, file_hash, text_hash, validate_embeddings
 
 import argparse
 import json
@@ -9,14 +10,6 @@ import torch
 
 from sentence_transformers import SentenceTransformer
 
-from generate_embeddings import (
-    DB_PATH,
-    OUTPUT_DIR,
-    MODEL_NAME,
-    file_hash,
-    text_hash,
-    validate_embeddings
-)
 
 
 class SemanticSearch:

@@ -1,9 +1,10 @@
+from bm25 import build_index, get_document
+from semantic import SemanticSearch
+
 import argparse
 import time
 from collections import defaultdict
 
-from search_bm25 import build_index, get_document
-from search_semantic import SemanticSearch
 
 
 def reciprocal_rank_fusion(rankings, k=60):
