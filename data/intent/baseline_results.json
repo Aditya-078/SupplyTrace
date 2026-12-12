@@ -1,0 +1,140 @@
+{
+  "model": "TF-IDF + Logistic Regression",
+  "evaluation_split": "validation",
+  "training_samples": 420,
+  "evaluation_samples": 90,
+  "accuracy": 0.8555555555555555,
+  "macro_precision": 0.8859649122807017,
+  "macro_recall": 0.8555555555555555,
+  "macro_f1": 0.8202614379084968,
+  "training_seconds": 0.044227299998965464,
+  "batch_inference_seconds": 0.0020501999988482567,
+  "batch_average_ms_per_query": 0.022779999987202853,
+  "vocabulary_size": 1067,
+  "labels": [
+    "exact_lookup",
+    "multi_step",
+    "relationship_search",
+    "semantic_search",
+    "temporal_search",
+    "unsupported"
+  ],
+  "confusion_matrix": [
+    [
+      14,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      15,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      0,
+      3,
+      0,
+      4,
+      3
+    ],
+    [
+      0,
+      0,
+      0,
+      15,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      15,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      15
+    ]
+  ],
+  "misclassifications": [
+    {
+      "query": "Who manufactures Lisdexamfetamine Dimesylate according to the records?",
+      "expected": "relationship_search",
+      "predicted": "temporal_search"
+    },
+    {
+      "query": "What drug is associated with D-0001-2015?",
+      "expected": "relationship_search",
+      "predicted": "exact_lookup"
+    },
+    {
+      "query": "What drug is associated with D-0001-2023?",
+      "expected": "relationship_search",
+      "predicted": "exact_lookup"
+    },
+    {
+      "query": "Get the full details of D-0001-2027",
+      "expected": "exact_lookup",
+      "predicted": "unsupported"
+    },
+    {
+      "query": "Who manufactures Morphine Sulfate according to the records?",
+      "expected": "relationship_search",
+      "predicted": "temporal_search"
+    },
+    {
+      "query": "What drug is associated with D-0001-2022?",
+      "expected": "relationship_search",
+      "predicted": "exact_lookup"
+    },
+    {
+      "query": "What is the recall classification of D-0232-2019?",
+      "expected": "relationship_search",
+      "predicted": "unsupported"
+    },
+    {
+      "query": "What is the recall classification of D-0001-2018?",
+      "expected": "relationship_search",
+      "predicted": "unsupported"
+    },
+    {
+      "query": "What is the recall classification of D-0001-2022?",
+      "expected": "relationship_search",
+      "predicted": "unsupported"
+    },
+    {
+      "query": "What drug is associated with D-0001-2018?",
+      "expected": "relationship_search",
+      "predicted": "exact_lookup"
+    },
+    {
+      "query": "Who manufactures Acetaminophen according to the records?",
+      "expected": "relationship_search",
+      "predicted": "temporal_search"
+    },
+    {
+      "query": "Who manufactures Testosterone Cypionate according to the records?",
+      "expected": "relationship_search",
+      "predicted": "temporal_search"
+    },
+    {
+      "query": "What drug is associated with D-0232-2019?",
+      "expected": "relationship_search",
+      "predicted": "exact_lookup"
+    }
+  ],
+  "model_size_bytes": 80469
+}

@@ -1,0 +1,665 @@
+{
+  "evaluation_split": "test",
+  "test_samples": 90,
+  "models": [
+    {
+      "model": "Existing rule-based router",
+      "test_samples": 90,
+      "accuracy": 0.5555555555555556,
+      "macro_precision": 0.4444444444444444,
+      "macro_recall": 0.5555555555555555,
+      "macro_f1": 0.47222222222222215,
+      "mean_latency_ms": 0.004297777761368909,
+      "median_latency_ms": 0.004300000000512227,
+      "labels": [
+        "exact_lookup",
+        "multi_step",
+        "relationship_search",
+        "semantic_search",
+        "temporal_search",
+        "unsupported"
+      ],
+      "confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          10,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          15,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          0,
+          0
+        ]
+      ],
+      "classification_report": {
+        "exact_lookup": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 15.0
+        },
+        "multi_step": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 15.0
+        },
+        "relationship_search": {
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.3333333333333333,
+          "support": 15.0
+        },
+        "semantic_search": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1-score": 0.5,
+          "support": 15.0
+        },
+        "temporal_search": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 15.0
+        },
+        "unsupported": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 15.0
+        },
+        "accuracy": 0.5555555555555556,
+        "macro avg": {
+          "precision": 0.4444444444444444,
+          "recall": 0.5555555555555555,
+          "f1-score": 0.47222222222222215,
+          "support": 90.0
+        },
+        "weighted avg": {
+          "precision": 0.4444444444444444,
+          "recall": 0.5555555555555556,
+          "f1-score": 0.4722222222222222,
+          "support": 90.0
+        }
+      },
+      "misclassifications": [
+        {
+          "query": "Who withdrew Epinephrine from the market?",
+          "expected": "relationship_search",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "Identify the recalling firm in D-0001-2016 and investigate its other recalls",
+          "expected": "multi_step",
+          "predicted": "relationship_search"
+        },
+        {
+          "query": "What is the population of Germany?",
+          "expected": "unsupported",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "Explain the grammar of Italian",
+          "expected": "unsupported",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "Which NDC identifiers are associated with Bupivacaine?",
+          "expected": "relationship_search",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "Which NDC identifiers are associated with Valsartan?",
+          "expected": "relationship_search",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "Identify the recalling firm in D-0001-2022 and investigate its other recalls",
+          "expected": "multi_step",
+          "predicted": "relationship_search"
+        },
+        {
+          "query": "Examine Lidocaine shortages and determine whether related recalls occurred",
+          "expected": "multi_step",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "Identify the recalling firm in D-0001-2020 and investigate its other recalls",
+          "expected": "multi_step",
+          "predicted": "relationship_search"
+        },
+        {
+          "query": "What is the population of Italy?",
+          "expected": "unsupported",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "How can I become better at tennis?",
+          "expected": "unsupported",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "Trace the company and drug in D-0001-2021 and find related notices from other sources",
+          "expected": "multi_step",
+          "predicted": "relationship_search"
+        },
+        {
+          "query": "Who withdrew Testosterone from the market?",
+          "expected": "relationship_search",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "Who withdrew Levothyroxine Sodium from the market?",
+          "expected": "relationship_search",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "Trace the company and drug in D-0001-2017 and find related notices from other sources",
+          "expected": "multi_step",
+          "predicted": "relationship_search"
+        },
+        {
+          "query": "Trace the company and drug in D-0001-2024 and find related notices from other sources",
+          "expected": "multi_step",
+          "predicted": "relationship_search"
+        },
+        {
+          "query": "How can I become better at basketball?",
+          "expected": "unsupported",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "Which NDC identifiers are associated with Testosterone Cypionate?",
+          "expected": "relationship_search",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "Which NDC identifiers are associated with Testosterone?",
+          "expected": "relationship_search",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "Who withdrew Morphine Sulfate from the market?",
+          "expected": "relationship_search",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "Trace the company and drug in D-0002-2016 and find related notices from other sources",
+          "expected": "multi_step",
+          "predicted": "relationship_search"
+        },
+        {
+          "query": "Examine Bupivacaine Hydrochloride shortages and determine whether related recalls occurred",
+          "expected": "multi_step",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "How can I become better at football?",
+          "expected": "unsupported",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "Examine Dextrose shortages and determine whether related recalls occurred",
+          "expected": "multi_step",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "Trace the company and drug in D-0001-2027 and find related notices from other sources",
+          "expected": "multi_step",
+          "predicted": "relationship_search"
+        },
+        {
+          "query": "Identify the recalling firm in D-0001-2027 and investigate its other recalls",
+          "expected": "multi_step",
+          "predicted": "relationship_search"
+        },
+        {
+          "query": "Identify the recalling firm in D-0001-2017 and investigate its other recalls",
+          "expected": "multi_step",
+          "predicted": "relationship_search"
+        },
+        {
+          "query": "Explain the grammar of French",
+          "expected": "unsupported",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "Examine Morphine Sulfate shortages and determine whether related recalls occurred",
+          "expected": "multi_step",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "Who withdrew Lidocaine from the market?",
+          "expected": "relationship_search",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "Explain the grammar of Japanese",
+          "expected": "unsupported",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "Explain the grammar of German",
+          "expected": "unsupported",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "What is the population of Spain?",
+          "expected": "unsupported",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "Examine Valsartan shortages and determine whether related recalls occurred",
+          "expected": "multi_step",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "What is the population of Japan?",
+          "expected": "unsupported",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "How can I become better at hockey?",
+          "expected": "unsupported",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "How can I become better at cricket?",
+          "expected": "unsupported",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "Explain the grammar of Spanish",
+          "expected": "unsupported",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "Which NDC identifiers are associated with Dextroamphetamine Sulfate?",
+          "expected": "relationship_search",
+          "predicted": "semantic_search"
+        },
+        {
+          "query": "What is the population of India?",
+          "expected": "unsupported",
+          "predicted": "semantic_search"
+        }
+      ],
+      "device": "CPU",
+      "model_size_bytes": null
+    },
+    {
+      "model": "TF-IDF + Logistic Regression",
+      "test_samples": 90,
+      "accuracy": 0.8444444444444444,
+      "macro_precision": 0.841769084029146,
+      "macro_recall": 0.8444444444444444,
+      "macro_f1": 0.8317470519676401,
+      "mean_latency_ms": 0.7719144445420372,
+      "median_latency_ms": 0.6762000002709101,
+      "labels": [
+        "exact_lookup",
+        "multi_step",
+        "relationship_search",
+        "semantic_search",
+        "temporal_search",
+        "unsupported"
+      ],
+      "confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          6,
+          0,
+          3,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          15,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          15
+        ]
+      ],
+      "classification_report": {
+        "exact_lookup": {
+          "precision": 0.7894736842105263,
+          "recall": 1.0,
+          "f1-score": 0.8823529411764706,
+          "support": 15.0
+        },
+        "multi_step": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 15.0
+        },
+        "relationship_search": {
+          "precision": 0.5454545454545454,
+          "recall": 0.4,
+          "f1-score": 0.46153846153846156,
+          "support": 15.0
+        },
+        "semantic_search": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 15.0
+        },
+        "temporal_search": {
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1-score": 0.9090909090909091,
+          "support": 15.0
+        },
+        "unsupported": {
+          "precision": 0.8823529411764706,
+          "recall": 1.0,
+          "f1-score": 0.9375,
+          "support": 15.0
+        },
+        "accuracy": 0.8444444444444444,
+        "macro avg": {
+          "precision": 0.841769084029146,
+          "recall": 0.8444444444444444,
+          "f1-score": 0.8317470519676401,
+          "support": 90.0
+        },
+        "weighted avg": {
+          "precision": 0.841769084029146,
+          "recall": 0.8444444444444444,
+          "f1-score": 0.8317470519676402,
+          "support": 90.0
+        }
+      },
+      "misclassifications": [
+        {
+          "query": "Who withdrew Epinephrine from the market?",
+          "expected": "relationship_search",
+          "predicted": "temporal_search"
+        },
+        {
+          "query": "Identify the recalling firm in D-0001-2016 and investigate its other recalls",
+          "expected": "multi_step",
+          "predicted": "relationship_search"
+        },
+        {
+          "query": "Identify the recalling firm in D-0001-2022 and investigate its other recalls",
+          "expected": "multi_step",
+          "predicted": "relationship_search"
+        },
+        {
+          "query": "What was the reason for recall D-0001-2019?",
+          "expected": "relationship_search",
+          "predicted": "exact_lookup"
+        },
+        {
+          "query": "Identify the recalling firm in D-0001-2020 and investigate its other recalls",
+          "expected": "multi_step",
+          "predicted": "relationship_search"
+        },
+        {
+          "query": "Who withdrew Testosterone from the market?",
+          "expected": "relationship_search",
+          "predicted": "temporal_search"
+        },
+        {
+          "query": "Who withdrew Levothyroxine Sodium from the market?",
+          "expected": "relationship_search",
+          "predicted": "unsupported"
+        },
+        {
+          "query": "Who withdrew Morphine Sulfate from the market?",
+          "expected": "relationship_search",
+          "predicted": "unsupported"
+        },
+        {
+          "query": "What was the reason for recall D-0001-2024?",
+          "expected": "relationship_search",
+          "predicted": "exact_lookup"
+        },
+        {
+          "query": "Identify the recalling firm in D-0001-2027 and investigate its other recalls",
+          "expected": "multi_step",
+          "predicted": "relationship_search"
+        },
+        {
+          "query": "Identify the recalling firm in D-0001-2017 and investigate its other recalls",
+          "expected": "multi_step",
+          "predicted": "relationship_search"
+        },
+        {
+          "query": "Who withdrew Lidocaine from the market?",
+          "expected": "relationship_search",
+          "predicted": "temporal_search"
+        },
+        {
+          "query": "What was the reason for recall D-0232-2019?",
+          "expected": "relationship_search",
+          "predicted": "exact_lookup"
+        },
+        {
+          "query": "What was the reason for recall D-0002-2016?",
+          "expected": "relationship_search",
+          "predicted": "exact_lookup"
+        }
+      ],
+      "device": "CPU",
+      "model_size_bytes": 80469
+    },
+    {
+      "model": "Fine-tuned DistilBERT",
+      "test_samples": 90,
+      "accuracy": 0.9555555555555556,
+      "macro_precision": 0.9649122807017544,
+      "macro_recall": 0.9555555555555556,
+      "macro_f1": 0.9547511312217195,
+      "mean_latency_ms": 7.128311111207747,
+      "median_latency_ms": 6.973499999730848,
+      "labels": [
+        "exact_lookup",
+        "multi_step",
+        "relationship_search",
+        "semantic_search",
+        "temporal_search",
+        "unsupported"
+      ],
+      "confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          15,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          11,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          15,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          15
+        ]
+      ],
+      "classification_report": {
+        "exact_lookup": {
+          "precision": 0.7894736842105263,
+          "recall": 1.0,
+          "f1-score": 0.8823529411764706,
+          "support": 15.0
+        },
+        "multi_step": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 15.0
+        },
+        "relationship_search": {
+          "precision": 1.0,
+          "recall": 0.7333333333333333,
+          "f1-score": 0.8461538461538461,
+          "support": 15.0
+        },
+        "semantic_search": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 15.0
+        },
+        "temporal_search": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 15.0
+        },
+        "unsupported": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 15.0
+        },
+        "accuracy": 0.9555555555555556,
+        "macro avg": {
+          "precision": 0.9649122807017544,
+          "recall": 0.9555555555555556,
+          "f1-score": 0.9547511312217195,
+          "support": 90.0
+        },
+        "weighted avg": {
+          "precision": 0.9649122807017544,
+          "recall": 0.9555555555555556,
+          "f1-score": 0.9547511312217195,
+          "support": 90.0
+        }
+      },
+      "misclassifications": [
+        {
+          "query": "What was the reason for recall D-0001-2017?",
+          "expected": "relationship_search",
+          "predicted": "exact_lookup"
+        },
+        {
+          "query": "What was the reason for recall D-0001-2019?",
+          "expected": "relationship_search",
+          "predicted": "exact_lookup"
+        },
+        {
+          "query": "What was the reason for recall D-0001-2024?",
+          "expected": "relationship_search",
+          "predicted": "exact_lookup"
+        },
+        {
+          "query": "What was the reason for recall D-0232-2019?",
+          "expected": "relationship_search",
+          "predicted": "exact_lookup"
+        }
+      ],
+      "device": "cuda",
+      "model_size_bytes": 268557930
+    }
+  ]
+}

@@ -1,0 +1,601 @@
+query,intent,template_id,split
+Show regulatory records before 2016,temporal_search,temporal_search_05,train
+Find popular tourist attractions in Japan,unsupported,unsupported_10,validation
+Check whether the drug affected by D-0001-2019 appears in other recall notices,multi_step,multi_step_10,train
+Who withdrew Epinephrine from the market?,relationship_search,relationship_search_12,test
+Who manufactures Lisdexamfetamine Dimesylate according to the records?,relationship_search,relationship_search_01,validation
+What therapeutic category contains Bupivacaine Hydrochloride?,relationship_search,relationship_search_17,train
+Who won the latest basketball championship?,unsupported,unsupported_00,train
+Show shortage documents for the period 2019-2026,temporal_search,temporal_search_08,train
+Translate this sentence into Italian,unsupported,unsupported_08,train
+Help me investigate the general issue of manufacturing problems,semantic_search,semantic_search_15,train
+What was the reason for recall D-0001-2017?,relationship_search,relationship_search_03,test
+What company is listed for shortages of Bupivacaine Hydrochloride?,relationship_search,relationship_search_11,train
+List FDA notices between 2022 and 2023,temporal_search,temporal_search_02,train
+Find recalls of Valsartan and check whether it is also listed in shortage records,multi_step,multi_step_00,train
+Surface passages concerning microbial contamination,semantic_search,semantic_search_16,train
+FDA recall reference: D-0001-2022,exact_lookup,exact_lookup_19,train
+Identify the organization linked to D-0001-2016,relationship_search,relationship_search_18,train
+What caused the recall of Acetaminophen?,relationship_search,relationship_search_13,train
+Compare companies listed in Lisdexamfetamine Dimesylate shortage notices with firms recalling the same drug,multi_step,multi_step_12,validation
+Identify the recalling firm in D-0001-2016 and investigate its other recalls,multi_step,multi_step_13,test
+Search for evidence of microbial contamination,semantic_search,semantic_search_02,train
+What is the population of Germany?,unsupported,unsupported_14,test
+Search the recall archive for 2017,temporal_search,temporal_search_11,train
+Retrieve notices concerning Fentanyl before 2026,temporal_search,temporal_search_15,validation
+Explain the rules of football,unsupported,unsupported_05,train
+Explain the grammar of Italian,unsupported,unsupported_12,test
+Which company recalled Tadalafil?,relationship_search,relationship_search_00,train
+Return the entry identified as D-0001-2019,exact_lookup,exact_lookup_12,train
+Show drug recalls from 2024,temporal_search,temporal_search_00,train
+Which NDC identifiers are associated with Bupivacaine?,relationship_search,relationship_search_16,test
+Show drug recalls from 2018,temporal_search,temporal_search_00,train
+What evidence discusses product quality defects?,semantic_search,semantic_search_14,train
+Trace the drug associated with D-0001-2027 across recall and shortage sources,multi_step,multi_step_06,train
+Show archived FDA entries from 2015,temporal_search,temporal_search_18,train
+List pharmaceutical records published after 2018,temporal_search,temporal_search_14,test
+Find the product in D-0001-2024 and compare its recall reasons across other records,multi_step,multi_step_16,train
+Which NDC identifiers are associated with Valsartan?,relationship_search,relationship_search_16,test
+Find recall D-0001-2018,exact_lookup,exact_lookup_00,test
+Identify the drugs affected by Glenmark Pharmaceuticals recalls,relationship_search,relationship_search_10,train
+Identify the recalling firm in D-0001-2022 and investigate its other recalls,multi_step,multi_step_13,test
+Limit the search to documents dated 2018,temporal_search,temporal_search_19,test
+Get the full details of D-0232-2019,exact_lookup,exact_lookup_07,validation
+What do the available sources say about drug availability?,semantic_search,semantic_search_09,train
+Show me the record for D-0001-2015,exact_lookup,exact_lookup_01,train
+Find recalls of Valsartan and compare their reasons across different notices,multi_step,multi_step_08,train
+Help me investigate the general issue of medicine supply disruptions,semantic_search,semantic_search_15,train
+Examine Lidocaine shortages and determine whether related recalls occurred,multi_step,multi_step_17,test
+Explain the rules of basketball,unsupported,unsupported_05,train
+Which pharmaceutical products are connected to Glenmark Pharmaceuticals?,relationship_search,relationship_search_19,train
+What was the reason for recall D-0001-2019?,relationship_search,relationship_search_03,test
+Identify the recalling firm for Valsartan,relationship_search,relationship_search_06,train
+Show documents about Tadalafil from 2020,temporal_search,temporal_search_12,train
+What dosage is mentioned in D-0002-2016?,relationship_search,relationship_search_15,train
+Help me investigate the general issue of packaging defects,semantic_search,semantic_search_15,train
+Find regulatory material relevant to drug availability,semantic_search,semantic_search_13,train
+Teach me to speak German,unsupported,unsupported_03,train
+Which firm issued notice D-0002-2016?,relationship_search,relationship_search_14,train
+Identify the recalling firm in D-0001-2020 and investigate its other recalls,multi_step,multi_step_13,test
+What drug is associated with D-0001-2015?,relationship_search,relationship_search_05,validation
+Find notices dated between 2020 and 2024,temporal_search,temporal_search_10,train
+Provide background information on microbial contamination,semantic_search,semantic_search_12,train
+What products are linked to Teva Pharmaceuticals USA?,relationship_search,relationship_search_07,train
+Show me the record for D-0001-2026,exact_lookup,exact_lookup_01,train
+Retrieve notices concerning Lidocaine before 2016,temporal_search,temporal_search_15,validation
+Which company is responsible for D-0001-2022?,relationship_search,relationship_search_04,train
+Which company recalled Bupivacaine Hydrochloride?,relationship_search,relationship_search_00,train
+Compare recall reasons for Sodium Chloride with its shortage records,multi_step,multi_step_04,train
+Search for identifier D-0232-2019,exact_lookup,exact_lookup_06,train
+Retrieve records available in 2022,temporal_search,temporal_search_09,train
+Find notices dated between 2018 and 2022,temporal_search,temporal_search_10,train
+What is the capital of Germany?,unsupported,unsupported_02,train
+Show shortage documents for the period 2021-2022,temporal_search,temporal_search_08,train
+Locate the notice numbered D-0001-2018,exact_lookup,exact_lookup_08,test
+Find companies that recalled Testosterone Cypionate and check their other recalled products,multi_step,multi_step_03,train
+Find information about medication safety,semantic_search,semantic_search_00,train
+What caused the recall of Methylprednisolone?,relationship_search,relationship_search_13,train
+Show documents about Fentanyl Citrate from 2023,temporal_search,temporal_search_12,train
+What drug is associated with D-0001-2023?,relationship_search,relationship_search_05,validation
+Show the complete notice bearing ID D-0001-2020,exact_lookup,exact_lookup_18,train
+Find shortage records for Lidocaine Hydrochloride and investigate related product recalls,multi_step,multi_step_11,train
+Which company recalled Valsartan?,relationship_search,relationship_search_00,train
+Identify products recalled by Attix Pharmaceuticals and compare their shortage statuses,multi_step,multi_step_18,train
+Return the entry identified as D-0002-2016,exact_lookup,exact_lookup_12,train
+Identify the drugs affected by Attix Pharmaceuticals recalls,relationship_search,relationship_search_10,train
+Search the recall archive for 2018,temporal_search,temporal_search_11,train
+Pull up D-0001-2025,exact_lookup,exact_lookup_10,train
+How do I cook pizza?,unsupported,unsupported_01,validation
+Which organization distributes Bupivacaine?,relationship_search,relationship_search_08,train
+Give me a recipe for pizza,unsupported,unsupported_06,train
+Find pharmaceutical notices issued during 2021,temporal_search,temporal_search_06,test
+Bring up the information stored under D-0002-2016,exact_lookup,exact_lookup_17,train
+I need the document associated with D-0001-2025,exact_lookup,exact_lookup_09,train
+Find material associated with product quality defects,semantic_search,semantic_search_08,test
+What is the capital of India?,unsupported,unsupported_02,train
+Identify products recalled by The Compounding Pharmacy of America and compare their shortage statuses,multi_step,multi_step_18,train
+I am interested in reports about manufacturing problems,semantic_search,semantic_search_18,train
+Explore documents concerning packaging defects,semantic_search,semantic_search_07,train
+Search shortage updates after 2021,temporal_search,temporal_search_04,validation
+Which firm issued notice D-0001-2025?,relationship_search,relationship_search_14,train
+What information is available on medication safety?,semantic_search,semantic_search_03,validation
+Provide background information on product quality defects,semantic_search,semantic_search_12,train
+Show documents discussing product quality defects,semantic_search,semantic_search_01,train
+Search shortage updates after 2024,temporal_search,temporal_search_04,validation
+What therapeutic category contains Lidocaine?,relationship_search,relationship_search_17,train
+Compare recall reasons for Testosterone Cypionate with its shortage records,multi_step,multi_step_04,train
+List recall reports from 2015 to 2026,temporal_search,temporal_search_07,train
+Help me investigate the general issue of pharmaceutical distribution,semantic_search,semantic_search_15,train
+Retrieve notices concerning Methylprednisolone before 2018,temporal_search,temporal_search_15,validation
+Which company is responsible for D-0001-2019?,relationship_search,relationship_search_04,train
+What do the available sources say about packaging defects?,semantic_search,semantic_search_09,train
+Find the product in D-0001-2022 and compare its recall reasons across other records,multi_step,multi_step_16,train
+Who won the latest cricket championship?,unsupported,unsupported_00,train
+Find the product in D-0001-2023 and compare its recall reasons across other records,multi_step,multi_step_16,train
+Give me relevant passages about medication safety,semantic_search,semantic_search_06,train
+Search shortage updates after 2023,temporal_search,temporal_search_04,validation
+Find popular tourist attractions in Italy,unsupported,unsupported_10,validation
+Show documents about Methylprednisolone from 2021,temporal_search,temporal_search_12,train
+Retrieve notices concerning Bupivacaine before 2021,temporal_search,temporal_search_15,validation
+Which company is responsible for D-0001-2021?,relationship_search,relationship_search_04,train
+Which drugs recalled by Akorn also appear in shortage notices?,multi_step,multi_step_01,train
+Retrieve notices concerning Fentanyl Citrate before 2025,temporal_search,temporal_search_15,validation
+Find notices dated between 2015 and 2023,temporal_search,temporal_search_10,train
+What do the available sources say about pharmaceutical distribution?,semantic_search,semantic_search_09,train
+Check whether the drug affected by D-0001-2020 appears in other recall notices,multi_step,multi_step_10,train
+Who are the famous players in football?,unsupported,unsupported_17,train
+Teach me to speak Japanese,unsupported,unsupported_03,train
+Show the complete notice bearing ID D-0001-2018,exact_lookup,exact_lookup_18,train
+Access the enforcement record D-0001-2015,exact_lookup,exact_lookup_16,validation
+What ingredients do I need for bread?,unsupported,unsupported_11,train
+Trace the drug associated with D-0232-2019 across recall and shortage sources,multi_step,multi_step_06,train
+Which company recalled Acetaminophen?,relationship_search,relationship_search_00,train
+Find shortage records for Testosterone and investigate related product recalls,multi_step,multi_step_11,train
+What is the population of Italy?,unsupported,unsupported_14,test
+Access the enforcement record D-0002-2016,exact_lookup,exact_lookup_16,validation
+How do I cook rice?,unsupported,unsupported_01,validation
+Give me a recipe for rice,unsupported,unsupported_06,train
+Bring up the information stored under D-0001-2015,exact_lookup,exact_lookup_17,train
+Locate the notice numbered D-0001-2017,exact_lookup,exact_lookup_08,test
+How can I become better at tennis?,unsupported,unsupported_09,test
+Recommend a holiday destination in Spain,unsupported,unsupported_04,train
+What are the best universities in India?,unsupported,unsupported_07,train
+Translate this sentence into Japanese,unsupported,unsupported_08,train
+Open recall entry D-0001-2019,exact_lookup,exact_lookup_04,train
+What is the recall classification of D-0001-2016?,relationship_search,relationship_search_09,validation
+Teach me to speak Spanish,unsupported,unsupported_03,train
+What company is listed for shortages of Valsartan?,relationship_search,relationship_search_11,train
+What is the capital of France?,unsupported,unsupported_02,train
+List FDA notices between 2020 and 2022,temporal_search,temporal_search_02,train
+What do the available sources say about medicine supply disruptions?,semantic_search,semantic_search_09,train
+Identify documents covering medication safety,semantic_search,semantic_search_10,validation
+Trace the company and drug in D-0001-2021 and find related notices from other sources,multi_step,multi_step_19,test
+I want to understand pharmaceutical distribution,semantic_search,semantic_search_05,validation
+Who withdrew Testosterone from the market?,relationship_search,relationship_search_12,test
+How long does it take to learn Spanish?,unsupported,unsupported_16,train
+Open recall entry D-0001-2015,exact_lookup,exact_lookup_04,train
+Fetch recall number D-0001-2024,exact_lookup,exact_lookup_11,train
+Pull up D-0001-2020,exact_lookup,exact_lookup_10,train
+Recommend restaurants that serve rice,unsupported,unsupported_19,train
+What company is listed for shortages of Testosterone Cypionate?,relationship_search,relationship_search_11,train
+Determine the products affected by Aidapak Services recalls and investigate their availability,multi_step,multi_step_09,train
+Show archived FDA entries from 2024,temporal_search,temporal_search_18,train
+Fetch recall number D-0002-2016,exact_lookup,exact_lookup_11,train
+Get the full details of D-0001-2027,exact_lookup,exact_lookup_07,validation
+What ingredients do I need for pasta?,unsupported,unsupported_11,train
+Identify the drugs affected by King Bio recalls,relationship_search,relationship_search_10,train
+Look for descriptions of medicine supply disruptions,semantic_search,semantic_search_19,train
+I am interested in reports about packaging defects,semantic_search,semantic_search_18,train
+Who manufactures Morphine Sulfate according to the records?,relationship_search,relationship_search_01,validation
+Compare recall reasons for Dextrose with its shortage records,multi_step,multi_step_04,train
+Which firm issued notice D-0001-2027?,relationship_search,relationship_search_14,train
+Locate the notice numbered D-0001-2023,exact_lookup,exact_lookup_08,test
+What drug is associated with D-0001-2022?,relationship_search,relationship_search_05,validation
+Who withdrew Levothyroxine Sodium from the market?,relationship_search,relationship_search_12,test
+Trace the company and drug in D-0001-2017 and find related notices from other sources,multi_step,multi_step_19,test
+Retrieve recall documents dated 2019,temporal_search,temporal_search_03,validation
+Find shortage reports concerning Estradiol in 2016,temporal_search,temporal_search_13,train
+Find recalls of Bupivacaine Hydrochloride and compare their reasons across different notices,multi_step,multi_step_08,train
+Which organization distributes Lidocaine?,relationship_search,relationship_search_08,train
+Retrieve records available in 2016,temporal_search,temporal_search_09,train
+Explain the rules of tennis,unsupported,unsupported_05,train
+Retrieve records available in 2018,temporal_search,temporal_search_09,train
+Find notices dated between 2016 and 2021,temporal_search,temporal_search_10,train
+What are the best universities in France?,unsupported,unsupported_07,train
+What therapeutic category contains Lisdexamfetamine Dimesylate?,relationship_search,relationship_search_17,train
+Help me investigate the general issue of microbial contamination,semantic_search,semantic_search_15,train
+What is the recall classification of D-0232-2019?,relationship_search,relationship_search_09,validation
+Show shortage documents for the period 2016-2021,temporal_search,temporal_search_08,train
+Search for identifier D-0001-2025,exact_lookup,exact_lookup_06,train
+Surface passages concerning production interruptions,semantic_search,semantic_search_16,train
+Show regulatory records before 2020,temporal_search,temporal_search_05,train
+Explore documents concerning product quality defects,semantic_search,semantic_search_07,train
+Access the enforcement record D-0001-2022,exact_lookup,exact_lookup_16,validation
+Identify manufacturers listed for Tadalafil and compare them with recalling firms,multi_step,multi_step_07,validation
+What dosage is mentioned in D-0001-2027?,relationship_search,relationship_search_15,train
+Who are the famous players in cricket?,unsupported,unsupported_17,train
+Give me relevant passages about manufacturing problems,semantic_search,semantic_search_06,train
+Retrieve recall documents dated 2017,temporal_search,temporal_search_03,validation
+Search shortage updates after 2017,temporal_search,temporal_search_04,validation
+List recall reports from 2021 to 2022,temporal_search,temporal_search_07,train
+Suggest a healthy version of bread,unsupported,unsupported_15,validation
+Find regulatory material relevant to production interruptions,semantic_search,semantic_search_13,train
+What are the best universities in Germany?,unsupported,unsupported_07,train
+Give me a recipe for bread,unsupported,unsupported_06,train
+Find information about production interruptions,semantic_search,semantic_search_00,train
+What company is listed for shortages of Epinephrine?,relationship_search,relationship_search_11,train
+Find recalls of Morphine Sulfate and compare their reasons across different notices,multi_step,multi_step_08,train
+Fetch recall number D-0001-2021,exact_lookup,exact_lookup_11,train
+Which company is responsible for D-0002-2015?,relationship_search,relationship_search_04,train
+Trace the company and drug in D-0001-2024 and find related notices from other sources,multi_step,multi_step_19,test
+Identify the recalling firm for Methylprednisolone,relationship_search,relationship_search_06,train
+Search the collection for discussions of medicine supply disruptions,semantic_search,semantic_search_11,train
+How can I become better at basketball?,unsupported,unsupported_09,test
+What dosage is mentioned in D-0001-2017?,relationship_search,relationship_search_15,train
+Which shortage notices were published during 2016?,temporal_search,temporal_search_17,train
+I want to understand product quality defects,semantic_search,semantic_search_05,validation
+Get the full details of D-0001-2019,exact_lookup,exact_lookup_07,validation
+Return the entry identified as D-0001-2022,exact_lookup,exact_lookup_12,train
+Give me relevant passages about production interruptions,semantic_search,semantic_search_06,train
+What evidence discusses production interruptions?,semantic_search,semantic_search_14,train
+Who are the famous players in tennis?,unsupported,unsupported_17,train
+Which NDC identifiers are associated with Testosterone Cypionate?,relationship_search,relationship_search_16,test
+What are the best universities in Japan?,unsupported,unsupported_07,train
+Identify the drug in D-0001-2021 and investigate its shortage status,multi_step,multi_step_02,validation
+Find regulatory material relevant to product quality defects,semantic_search,semantic_search_13,train
+Which NDC identifiers are associated with Testosterone?,relationship_search,relationship_search_16,test
+Identify the organization linked to D-0001-2015,relationship_search,relationship_search_18,train
+Who are the famous players in basketball?,unsupported,unsupported_17,train
+Search for identifier D-0001-2019,exact_lookup,exact_lookup_06,train
+Open recall entry D-0002-2015,exact_lookup,exact_lookup_04,train
+Search for evidence of production interruptions,semantic_search,semantic_search_02,train
+Which drugs were recalled by Pharmedium Services?,relationship_search,relationship_search_02,train
+Retrieve records available in 2021,temporal_search,temporal_search_09,train
+Search the collection for discussions of manufacturing problems,semantic_search,semantic_search_11,train
+Explain the rules of cricket,unsupported,unsupported_05,train
+Suggest a healthy version of pasta,unsupported,unsupported_15,validation
+Find material associated with drug availability,semantic_search,semantic_search_08,test
+Which pharmaceutical products are connected to Akorn?,relationship_search,relationship_search_19,train
+Show regulatory records before 2017,temporal_search,temporal_search_05,train
+Trace the drug associated with D-0001-2016 across recall and shortage sources,multi_step,multi_step_06,train
+Suggest a healthy version of soup,unsupported,unsupported_15,validation
+Recommend restaurants that serve pasta,unsupported,unsupported_19,train
+Find shortage records published in 2020,temporal_search,temporal_search_01,train
+Tell me about the history of football,unsupported,unsupported_13,train
+How do I cook pasta?,unsupported,unsupported_01,validation
+Retrieve document D-0001-2019,exact_lookup,exact_lookup_02,validation
+Find shortage reports concerning Acetaminophen in 2016,temporal_search,temporal_search_13,train
+Find information about drug availability,semantic_search,semantic_search_00,train
+Investigate Teva Pharmaceuticals USA recalls and compare the affected drugs with shortage listings,multi_step,multi_step_15,train
+What ingredients do I need for soup?,unsupported,unsupported_11,train
+Which pharmaceutical products are connected to Pharmedium Services?,relationship_search,relationship_search_19,train
+Help me plan a vacation in Spain,unsupported,unsupported_18,train
+Find shortage reports concerning Epinephrine in 2019,temporal_search,temporal_search_13,train
+Who withdrew Morphine Sulfate from the market?,relationship_search,relationship_search_12,test
+What do the available sources say about product quality defects?,semantic_search,semantic_search_09,train
+Find shortage records published in 2015,temporal_search,temporal_search_01,train
+Investigate Glenmark Pharmaceuticals recalls and compare the affected drugs with shortage listings,multi_step,multi_step_15,train
+What ingredients do I need for rice?,unsupported,unsupported_11,train
+List pharmaceutical records published after 2015,temporal_search,temporal_search_14,test
+Identify manufacturers listed for Testosterone Cypionate and compare them with recalling firms,multi_step,multi_step_07,validation
+Find information about medicine supply disruptions,semantic_search,semantic_search_00,train
+Find documents with content similar to product quality defects,semantic_search,semantic_search_17,test
+Identify products recalled by Aidapak Services and compare their shortage statuses,multi_step,multi_step_18,train
+Which drugs recalled by Glenmark Pharmaceuticals also appear in shortage notices?,multi_step,multi_step_01,train
+Look up D-0001-2023,exact_lookup,exact_lookup_03,test
+Recommend restaurants that serve pizza,unsupported,unsupported_19,train
+Retrieve document D-0001-2016,exact_lookup,exact_lookup_02,validation
+Show me the record for D-0001-2021,exact_lookup,exact_lookup_01,train
+Find companies that recalled Fentanyl Citrate and check their other recalled products,multi_step,multi_step_03,train
+Which shortage notices were published during 2024?,temporal_search,temporal_search_17,train
+Show drug recalls from 2016,temporal_search,temporal_search_00,train
+Locate the notice numbered D-0001-2026,exact_lookup,exact_lookup_08,test
+Find documents with content similar to medication safety,semantic_search,semantic_search_17,test
+Find material associated with microbial contamination,semantic_search,semantic_search_08,test
+Find the product in D-0001-2018 and compare its recall reasons across other records,multi_step,multi_step_16,train
+Recommend a holiday destination in Italy,unsupported,unsupported_04,train
+Search for evidence of medication safety,semantic_search,semantic_search_02,train
+Explore documents concerning drug availability,semantic_search,semantic_search_07,train
+Find pharmaceutical notices issued during 2023,temporal_search,temporal_search_06,test
+Pull up D-0001-2024,exact_lookup,exact_lookup_10,train
+Find documents with content similar to medicine supply disruptions,semantic_search,semantic_search_17,test
+Find recalls of Acetaminophen and check whether it is also listed in shortage records,multi_step,multi_step_00,train
+Give me the original record for D-0001-2023,exact_lookup,exact_lookup_14,train
+Connect Dextroamphetamine Sulfate recall evidence with relevant shortage evidence,multi_step,multi_step_14,train
+Find pharmaceutical notices issued during 2025,temporal_search,temporal_search_06,test
+Find recall D-0001-2021,exact_lookup,exact_lookup_00,test
+Give me the original record for D-0001-2020,exact_lookup,exact_lookup_14,train
+What company is listed for shortages of Acetaminophen?,relationship_search,relationship_search_11,train
+Find recall D-0001-2026,exact_lookup,exact_lookup_00,test
+Show documents discussing medication safety,semantic_search,semantic_search_01,train
+Retrieve recall documents dated 2018,temporal_search,temporal_search_03,validation
+What is the capital of Japan?,unsupported,unsupported_02,train
+Find pharmaceutical notices issued during 2022,temporal_search,temporal_search_06,test
+What evidence discusses microbial contamination?,semantic_search,semantic_search_14,train
+What products are linked to Main Street Family Pharmacy?,relationship_search,relationship_search_07,train
+Locate the notice numbered D-0001-2015,exact_lookup,exact_lookup_08,test
+Surface passages concerning manufacturing problems,semantic_search,semantic_search_16,train
+Limit the search to documents dated 2022,temporal_search,temporal_search_19,test
+Look for descriptions of microbial contamination,semantic_search,semantic_search_19,train
+What caused the recall of Testosterone Cypionate?,relationship_search,relationship_search_13,train
+What is the recall classification of D-0001-2018?,relationship_search,relationship_search_09,validation
+I want to understand production interruptions,semantic_search,semantic_search_05,validation
+What is the recall classification of D-0001-2022?,relationship_search,relationship_search_09,validation
+What was the reason for recall D-0001-2024?,relationship_search,relationship_search_03,test
+Filter recall records to the period 2022-2025,temporal_search,temporal_search_16,train
+Surface passages concerning pharmaceutical distribution,semantic_search,semantic_search_16,train
+Retrieve document D-0002-2016,exact_lookup,exact_lookup_02,validation
+Pull up D-0001-2023,exact_lookup,exact_lookup_10,train
+Who won the latest hockey championship?,unsupported,unsupported_00,train
+Open recall entry D-0001-2022,exact_lookup,exact_lookup_04,train
+What drug is associated with D-0001-2018?,relationship_search,relationship_search_05,validation
+Identify the drug in D-0001-2020 and investigate its shortage status,multi_step,multi_step_02,validation
+Find recalls of Methylprednisolone and compare their reasons across different notices,multi_step,multi_step_08,train
+Find material associated with sterility concerns,semantic_search,semantic_search_08,test
+FDA recall reference: D-0001-2026,exact_lookup,exact_lookup_19,train
+Find recall D-0001-2015,exact_lookup,exact_lookup_00,test
+Find shortage reports concerning Fentanyl Citrate in 2020,temporal_search,temporal_search_13,train
+Explore documents concerning production interruptions,semantic_search,semantic_search_07,train
+Find documents with content similar to manufacturing problems,semantic_search,semantic_search_17,test
+Which organization distributes Levothyroxine Sodium?,relationship_search,relationship_search_08,train
+Help me plan a vacation in India,unsupported,unsupported_18,train
+Compare companies listed in Acetaminophen shortage notices with firms recalling the same drug,multi_step,multi_step_12,validation
+Explore documents concerning medication safety,semantic_search,semantic_search_07,train
+Compare companies listed in Valsartan shortage notices with firms recalling the same drug,multi_step,multi_step_12,validation
+List recall reports from 2019 to 2021,temporal_search,temporal_search_07,train
+Give me relevant passages about drug availability,semantic_search,semantic_search_06,train
+I am interested in reports about medicine supply disruptions,semantic_search,semantic_search_18,train
+FDA recall reference: D-0001-2025,exact_lookup,exact_lookup_19,train
+I am interested in reports about sterility concerns,semantic_search,semantic_search_18,train
+Retrieve records available in 2020,temporal_search,temporal_search_09,train
+I need the document associated with D-0001-2021,exact_lookup,exact_lookup_09,train
+Investigate Akorn recalls and compare the affected drugs with shortage listings,multi_step,multi_step_15,train
+What is the capital of Italy?,unsupported,unsupported_02,train
+Teach me to speak Italian,unsupported,unsupported_03,train
+Find Teva Pharmaceuticals USA recalls and determine which affected drugs have shortage notices,multi_step,multi_step_05,train
+Explain the rules of hockey,unsupported,unsupported_05,train
+Provide background information on production interruptions,semantic_search,semantic_search_12,train
+Which drugs were recalled by Glenmark Pharmaceuticals?,relationship_search,relationship_search_02,train
+Trace the company and drug in D-0002-2016 and find related notices from other sources,multi_step,multi_step_19,test
+List pharmaceutical records published after 2022,temporal_search,temporal_search_14,test
+Find shortage records for Sodium Chloride and investigate related product recalls,multi_step,multi_step_11,train
+Find regulatory material relevant to medicine supply disruptions,semantic_search,semantic_search_13,train
+Identify the drug in D-0001-2018 and investigate its shortage status,multi_step,multi_step_02,validation
+Translate this sentence into French,unsupported,unsupported_08,train
+Search the recall archive for 2015,temporal_search,temporal_search_11,train
+Which organization distributes Sodium Chloride?,relationship_search,relationship_search_08,train
+Look up D-0001-2026,exact_lookup,exact_lookup_03,test
+Compare companies listed in Tadalafil shortage notices with firms recalling the same drug,multi_step,multi_step_12,validation
+Show the complete notice bearing ID D-0001-2023,exact_lookup,exact_lookup_18,train
+Look for descriptions of packaging defects,semantic_search,semantic_search_19,train
+What therapeutic category contains Dextrose?,relationship_search,relationship_search_17,train
+Look for descriptions of medication safety,semantic_search,semantic_search_19,train
+Help me plan a vacation in Italy,unsupported,unsupported_18,train
+What information is available on sterility concerns?,semantic_search,semantic_search_03,validation
+Find shortage records published in 2021,temporal_search,temporal_search_01,train
+Compare companies listed in Fentanyl shortage notices with firms recalling the same drug,multi_step,multi_step_12,validation
+Find companies that recalled Lisdexamfetamine Dimesylate and check their other recalled products,multi_step,multi_step_03,train
+Show regulatory records before 2015,temporal_search,temporal_search_05,train
+Identify manufacturers listed for Sodium Chloride and compare them with recalling firms,multi_step,multi_step_07,validation
+Can you find D-0002-2015?,exact_lookup,exact_lookup_13,train
+Who manufactures Bupivacaine Hydrochloride according to the records?,relationship_search,relationship_search_01,validation
+What products are linked to The Compounding Pharmacy of America?,relationship_search,relationship_search_07,train
+What dosage is mentioned in D-0001-2015?,relationship_search,relationship_search_15,train
+Examine Bupivacaine Hydrochloride shortages and determine whether related recalls occurred,multi_step,multi_step_17,test
+Recommend a holiday destination in Japan,unsupported,unsupported_04,train
+How can I become better at football?,unsupported,unsupported_09,test
+Find material associated with medication safety,semantic_search,semantic_search_08,test
+Surface passages concerning drug availability,semantic_search,semantic_search_16,train
+What information is available on packaging defects?,semantic_search,semantic_search_03,validation
+Identify the recalling firm for Lidocaine,relationship_search,relationship_search_06,train
+Search for evidence of drug availability,semantic_search,semantic_search_02,train
+Search the recall archive for 2019,temporal_search,temporal_search_11,train
+Access the enforcement record D-0001-2027,exact_lookup,exact_lookup_16,validation
+Retrieve document D-0232-2019,exact_lookup,exact_lookup_02,validation
+Search shortage updates after 2026,temporal_search,temporal_search_04,validation
+Limit the search to documents dated 2015,temporal_search,temporal_search_19,test
+What is the recall classification of D-0001-2017?,relationship_search,relationship_search_09,validation
+I want to understand drug availability,semantic_search,semantic_search_05,validation
+Connect Fentanyl recall evidence with relevant shortage evidence,multi_step,multi_step_14,train
+Show archived FDA entries from 2017,temporal_search,temporal_search_18,train
+Which shortage notices were published during 2023?,temporal_search,temporal_search_17,train
+Limit the search to documents dated 2025,temporal_search,temporal_search_19,test
+Tell me about the history of tennis,unsupported,unsupported_13,train
+Trace the drug associated with D-0001-2024 across recall and shortage sources,multi_step,multi_step_06,train
+Where is the notice with reference D-0001-2019?,exact_lookup,exact_lookup_15,train
+I need the document associated with D-0232-2019,exact_lookup,exact_lookup_09,train
+Retrieve document D-0001-2017,exact_lookup,exact_lookup_02,validation
+Who are the famous players in hockey?,unsupported,unsupported_17,train
+Look up D-0001-2019,exact_lookup,exact_lookup_03,test
+Filter recall records to the period 2017-2025,temporal_search,temporal_search_16,train
+Connect Epinephrine recall evidence with relevant shortage evidence,multi_step,multi_step_14,train
+How long does it take to learn German?,unsupported,unsupported_16,train
+Show documents about Lidocaine from 2023,temporal_search,temporal_search_12,train
+Find shortage records published in 2017,temporal_search,temporal_search_01,train
+Find popular tourist attractions in France,unsupported,unsupported_10,validation
+Recommend restaurants that serve bread,unsupported,unsupported_19,train
+Show archived FDA entries from 2026,temporal_search,temporal_search_18,train
+What therapeutic category contains Lidocaine Hydrochloride?,relationship_search,relationship_search_17,train
+Show me the record for D-0001-2023,exact_lookup,exact_lookup_01,train
+Find pharmaceutical notices issued during 2026,temporal_search,temporal_search_06,test
+Look up D-0001-2022,exact_lookup,exact_lookup_03,test
+Examine Dextrose shortages and determine whether related recalls occurred,multi_step,multi_step_17,test
+Where is the notice with reference D-0001-2025?,exact_lookup,exact_lookup_15,train
+What caused the recall of Estradiol?,relationship_search,relationship_search_13,train
+Identify the organization linked to D-0002-2015,relationship_search,relationship_search_18,train
+Display the FDA record D-0001-2023,exact_lookup,exact_lookup_05,train
+Find companies that recalled Acetaminophen and check their other recalled products,multi_step,multi_step_03,train
+Trace the company and drug in D-0001-2027 and find related notices from other sources,multi_step,multi_step_19,test
+Look up D-0001-2016,exact_lookup,exact_lookup_03,test
+Identify the organization linked to D-0001-2022,relationship_search,relationship_search_18,train
+How long does it take to learn French?,unsupported,unsupported_16,train
+Show archived FDA entries from 2016,temporal_search,temporal_search_18,train
+Which drugs recalled by Pharmedium Services also appear in shortage notices?,multi_step,multi_step_01,train
+Give me the original record for D-0232-2019,exact_lookup,exact_lookup_14,train
+Trace the drug associated with D-0001-2019 across recall and shortage sources,multi_step,multi_step_06,train
+What products are linked to Attix Pharmaceuticals?,relationship_search,relationship_search_07,train
+Which pharmaceutical products are connected to Attix Pharmaceuticals?,relationship_search,relationship_search_19,train
+Identify documents covering production interruptions,semantic_search,semantic_search_10,validation
+Bring up the information stored under D-0001-2023,exact_lookup,exact_lookup_17,train
+Connect Bupivacaine Hydrochloride recall evidence with relevant shortage evidence,multi_step,multi_step_14,train
+Identify the drug in D-0001-2024 and investigate its shortage status,multi_step,multi_step_02,validation
+Find shortage records published in 2024,temporal_search,temporal_search_01,train
+Find Attix Pharmaceuticals recalls and determine which affected drugs have shortage notices,multi_step,multi_step_05,train
+List recall reports from 2024 to 2026,temporal_search,temporal_search_07,train
+Recommend a holiday destination in Germany,unsupported,unsupported_04,train
+List FDA notices between 2023 and 2026,temporal_search,temporal_search_02,train
+What are the best universities in Italy?,unsupported,unsupported_07,train
+Which drugs were recalled by Attix Pharmaceuticals?,relationship_search,relationship_search_02,train
+What dosage is mentioned in D-0001-2019?,relationship_search,relationship_search_15,train
+Determine the products affected by The Compounding Pharmacy of America recalls and investigate their availability,multi_step,multi_step_09,train
+Identify the recalling firm for Lidocaine Hydrochloride,relationship_search,relationship_search_06,train
+Give me relevant passages about pharmaceutical distribution,semantic_search,semantic_search_06,train
+Show shortage documents for the period 2017-2026,temporal_search,temporal_search_08,train
+Find popular tourist attractions in Spain,unsupported,unsupported_10,validation
+Which drugs were recalled by Teva Pharmaceuticals USA?,relationship_search,relationship_search_02,train
+Identify the recalling firm in D-0001-2027 and investigate its other recalls,multi_step,multi_step_13,test
+Find notices dated between 2020 and 2022,temporal_search,temporal_search_10,train
+Find reports related to pharmaceutical distribution,semantic_search,semantic_search_04,test
+Compare recall reasons for Epinephrine with its shortage records,multi_step,multi_step_04,train
+Provide background information on packaging defects,semantic_search,semantic_search_12,train
+Can you find D-0001-2023?,exact_lookup,exact_lookup_13,train
+List pharmaceutical records published after 2025,temporal_search,temporal_search_14,test
+Find the product in D-0232-2019 and compare its recall reasons across other records,multi_step,multi_step_16,train
+What products are linked to Dr. Reddy's Laboratories?,relationship_search,relationship_search_07,train
+Bring up the information stored under D-0001-2017,exact_lookup,exact_lookup_17,train
+Check whether the drug affected by D-0232-2019 appears in other recall notices,multi_step,multi_step_10,train
+Identify the recalling firm in D-0001-2017 and investigate its other recalls,multi_step,multi_step_13,test
+Find shortage records for Bupivacaine Hydrochloride and investigate related product recalls,multi_step,multi_step_11,train
+Identify the drugs affected by Dr. Reddy's Laboratories recalls,relationship_search,relationship_search_10,train
+Provide background information on manufacturing problems,semantic_search,semantic_search_12,train
+Can you find D-0001-2017?,exact_lookup,exact_lookup_13,train
+Translate this sentence into German,unsupported,unsupported_08,train
+Investigate Aidapak Services recalls and compare the affected drugs with shortage listings,multi_step,multi_step_15,train
+Identify products recalled by Dr. Reddy's Laboratories and compare their shortage statuses,multi_step,multi_step_18,train
+Fetch recall number D-0232-2019,exact_lookup,exact_lookup_11,train
+Determine the products affected by King Bio recalls and investigate their availability,multi_step,multi_step_09,train
+Where is the notice with reference D-0001-2022?,exact_lookup,exact_lookup_15,train
+Which company is responsible for D-0001-2017?,relationship_search,relationship_search_04,train
+Find recalls of Morphine Sulfate and check whether it is also listed in shortage records,multi_step,multi_step_00,train
+How do I cook soup?,unsupported,unsupported_01,validation
+Find information about sterility concerns,semantic_search,semantic_search_00,train
+Find documents with content similar to microbial contamination,semantic_search,semantic_search_17,test
+Open recall entry D-0001-2018,exact_lookup,exact_lookup_04,train
+Explain the grammar of French,unsupported,unsupported_12,test
+Search for identifier D-0001-2022,exact_lookup,exact_lookup_06,train
+Show me the record for D-0001-2024,exact_lookup,exact_lookup_01,train
+Limit the search to documents dated 2020,temporal_search,temporal_search_19,test
+Filter recall records to the period 2016-2022,temporal_search,temporal_search_16,train
+Examine Morphine Sulfate shortages and determine whether related recalls occurred,multi_step,multi_step_17,test
+Who won the latest football championship?,unsupported,unsupported_00,train
+Who withdrew Lidocaine from the market?,relationship_search,relationship_search_12,test
+Which shortage notices were published during 2021?,temporal_search,temporal_search_17,train
+Which drugs were recalled by Akorn?,relationship_search,relationship_search_02,train
+Identify the recalling firm for Dextroamphetamine Sulfate,relationship_search,relationship_search_06,train
+What was the reason for recall D-0232-2019?,relationship_search,relationship_search_03,test
+How long does it take to learn Japanese?,unsupported,unsupported_16,train
+Search the collection for discussions of packaging defects,semantic_search,semantic_search_11,train
+Find Akorn recalls and determine which affected drugs have shortage notices,multi_step,multi_step_05,train
+Show drug recalls from 2025,temporal_search,temporal_search_00,train
+Identify documents covering product quality defects,semantic_search,semantic_search_10,validation
+Which drugs recalled by The Compounding Pharmacy of America also appear in shortage notices?,multi_step,multi_step_01,train
+Can you find D-0001-2015?,exact_lookup,exact_lookup_13,train
+Find recalls of Estradiol and compare their reasons across different notices,multi_step,multi_step_08,train
+Explain the grammar of Japanese,unsupported,unsupported_12,test
+Search the collection for discussions of product quality defects,semantic_search,semantic_search_11,train
+Search the recall archive for 2020,temporal_search,temporal_search_11,train
+Pull up D-0001-2015,exact_lookup,exact_lookup_10,train
+Explain the grammar of German,unsupported,unsupported_12,test
+Show documents discussing pharmaceutical distribution,semantic_search,semantic_search_01,train
+Who won the latest tennis championship?,unsupported,unsupported_00,train
+Identify documents covering medicine supply disruptions,semantic_search,semantic_search_10,validation
+Identify manufacturers listed for Bupivacaine Hydrochloride and compare them with recalling firms,multi_step,multi_step_07,validation
+What is the population of Spain?,unsupported,unsupported_14,test
+Find Pharmedium Services recalls and determine which affected drugs have shortage notices,multi_step,multi_step_05,train
+Identify the organization linked to D-0001-2021,relationship_search,relationship_search_18,train
+Give me the original record for D-0001-2022,exact_lookup,exact_lookup_14,train
+Investigate Main Street Family Pharmacy recalls and compare the affected drugs with shortage listings,multi_step,multi_step_15,train
+Which shortage notices were published during 2018?,temporal_search,temporal_search_17,train
+Show documents about Methylprednisolone from 2017,temporal_search,temporal_search_12,train
+Give me the original record for D-0001-2026,exact_lookup,exact_lookup_14,train
+Return the entry identified as D-0001-2023,exact_lookup,exact_lookup_12,train
+Tell me about the history of cricket,unsupported,unsupported_13,train
+Which firm issued notice D-0001-2016?,relationship_search,relationship_search_14,train
+Where is the notice with reference D-0001-2020?,exact_lookup,exact_lookup_15,train
+Search for evidence of medicine supply disruptions,semantic_search,semantic_search_02,train
+Find regulatory material relevant to medication safety,semantic_search,semantic_search_13,train
+Get the full details of D-0001-2026,exact_lookup,exact_lookup_07,validation
+Look for descriptions of production interruptions,semantic_search,semantic_search_19,train
+How do I cook bread?,unsupported,unsupported_01,validation
+Find shortage records for Levothyroxine Sodium and investigate related product recalls,multi_step,multi_step_11,train
+Show the complete notice bearing ID D-0002-2015,exact_lookup,exact_lookup_18,train
+Examine Valsartan shortages and determine whether related recalls occurred,multi_step,multi_step_17,test
+Find recalls of Bupivacaine and check whether it is also listed in shortage records,multi_step,multi_step_00,train
+List FDA notices between 2016 and 2018,temporal_search,temporal_search_02,train
+Can you find D-0001-2025?,exact_lookup,exact_lookup_13,train
+What is the population of Japan?,unsupported,unsupported_14,test
+Which organization distributes Morphine Sulfate?,relationship_search,relationship_search_08,train
+Find reports related to manufacturing problems,semantic_search,semantic_search_04,test
+Determine the products affected by Teva Pharmaceuticals USA recalls and investigate their availability,multi_step,multi_step_09,train
+Display the FDA record D-0001-2027,exact_lookup,exact_lookup_05,train
+Which firm issued notice D-0002-2015?,relationship_search,relationship_search_14,train
+Check whether the drug affected by D-0001-2015 appears in other recall notices,multi_step,multi_step_10,train
+Find recalls of Testosterone Cypionate and check whether it is also listed in shortage records,multi_step,multi_step_00,train
+Give me a recipe for pasta,unsupported,unsupported_06,train
+Return the entry identified as D-0001-2015,exact_lookup,exact_lookup_12,train
+Filter recall records to the period 2021-2022,temporal_search,temporal_search_16,train
+Search for identifier D-0002-2015,exact_lookup,exact_lookup_06,train
+Who manufactures Acetaminophen according to the records?,relationship_search,relationship_search_01,validation
+Help me plan a vacation in Japan,unsupported,unsupported_18,train
+Identify manufacturers listed for Levothyroxine Sodium and compare them with recalling firms,multi_step,multi_step_07,validation
+Search the collection for discussions of medication safety,semantic_search,semantic_search_11,train
+Recommend a holiday destination in France,unsupported,unsupported_04,train
+Connect Lisdexamfetamine Dimesylate recall evidence with relevant shortage evidence,multi_step,multi_step_14,train
+Find companies that recalled Dextrose and check their other recalled products,multi_step,multi_step_03,train
+Which pharmaceutical products are connected to King Bio?,relationship_search,relationship_search_19,train
+Bring up the information stored under D-0001-2022,exact_lookup,exact_lookup_17,train
+Compare recall reasons for Fentanyl with its shortage records,multi_step,multi_step_04,train
+FDA recall reference: D-0001-2018,exact_lookup,exact_lookup_19,train
+Identify products recalled by Glenmark Pharmaceuticals and compare their shortage statuses,multi_step,multi_step_18,train
+Show regulatory records before 2022,temporal_search,temporal_search_05,train
+I need the document associated with D-0001-2022,exact_lookup,exact_lookup_09,train
+How can I become better at hockey?,unsupported,unsupported_09,test
+Retrieve recall documents dated 2024,temporal_search,temporal_search_03,validation
+What ingredients do I need for pizza?,unsupported,unsupported_11,train
+List FDA notices between 2024 and 2026,temporal_search,temporal_search_02,train
+Show drug recalls from 2026,temporal_search,temporal_search_00,train
+What evidence discusses drug availability?,semantic_search,semantic_search_14,train
+Recommend restaurants that serve soup,unsupported,unsupported_19,train
+What evidence discusses medication safety?,semantic_search,semantic_search_14,train
+Fetch recall number D-0001-2018,exact_lookup,exact_lookup_11,train
+What information is available on microbial contamination?,semantic_search,semantic_search_03,validation
+Find reports related to product quality defects,semantic_search,semantic_search_04,test
+Identify documents covering sterility concerns,semantic_search,semantic_search_10,validation
+How long does it take to learn Italian?,unsupported,unsupported_16,train
+Teach me to speak French,unsupported,unsupported_03,train
+Retrieve recall documents dated 2026,temporal_search,temporal_search_03,validation
+I am interested in reports about microbial contamination,semantic_search,semantic_search_18,train
+Find Aidapak Services recalls and determine which affected drugs have shortage notices,multi_step,multi_step_05,train
+Find shortage reports concerning Valsartan in 2021,temporal_search,temporal_search_13,train
+Display the FDA record D-0001-2026,exact_lookup,exact_lookup_05,train
+Show shortage documents for the period 2020-2023,temporal_search,temporal_search_08,train
+Tell me about the history of basketball,unsupported,unsupported_13,train
+Suggest a healthy version of pizza,unsupported,unsupported_15,validation
+Show the complete notice bearing ID D-0001-2021,exact_lookup,exact_lookup_18,train
+Who manufactures Testosterone Cypionate according to the records?,relationship_search,relationship_search_01,validation
+Help me plan a vacation in Germany,unsupported,unsupported_18,train
+List recall reports from 2017 to 2026,temporal_search,temporal_search_07,train
+Suggest a healthy version of rice,unsupported,unsupported_15,validation
+Identify the drugs affected by Pharmedium Services recalls,relationship_search,relationship_search_10,train
+Find recall D-0002-2016,exact_lookup,exact_lookup_00,test
+Find reports related to microbial contamination,semantic_search,semantic_search_04,test
+Find popular tourist attractions in Germany,unsupported,unsupported_10,validation
+List pharmaceutical records published after 2020,temporal_search,temporal_search_14,test
+I need the document associated with D-0001-2027,exact_lookup,exact_lookup_09,train
+Filter recall records to the period 2021-2023,temporal_search,temporal_search_16,train
+How can I become better at cricket?,unsupported,unsupported_09,test
+Explain the grammar of Spanish,unsupported,unsupported_12,test
+Find reports related to packaging defects,semantic_search,semantic_search_04,test
+What drug is associated with D-0232-2019?,relationship_search,relationship_search_05,validation
+Identify the drug in D-0001-2025 and investigate its shortage status,multi_step,multi_step_02,validation
+Show documents discussing packaging defects,semantic_search,semantic_search_01,train
+Display the FDA record D-0002-2015,exact_lookup,exact_lookup_05,train
+I want to understand sterility concerns,semantic_search,semantic_search_05,validation
+What was the reason for recall D-0002-2016?,relationship_search,relationship_search_03,test
+What caused the recall of Sodium Chloride?,relationship_search,relationship_search_13,train
+Which NDC identifiers are associated with Dextroamphetamine Sulfate?,relationship_search,relationship_search_16,test
+Which company recalled Bupivacaine?,relationship_search,relationship_search_00,train
+Show documents discussing medicine supply disruptions,semantic_search,semantic_search_01,train
+Check whether the drug affected by D-0001-2025 appears in other recall notices,multi_step,multi_step_10,train
+Where is the notice with reference D-0001-2018?,exact_lookup,exact_lookup_15,train
+What is the population of India?,unsupported,unsupported_14,test
+Access the enforcement record D-0001-2025,exact_lookup,exact_lookup_16,validation
+Get the full details of D-0002-2015,exact_lookup,exact_lookup_07,validation
+Give me a recipe for soup,unsupported,unsupported_06,train
+Determine the products affected by Main Street Family Pharmacy recalls and investigate their availability,multi_step,multi_step_09,train
+Tell me about the history of hockey,unsupported,unsupported_13,train
+Translate this sentence into Spanish,unsupported,unsupported_08,train
+Which drugs recalled by Aidapak Services also appear in shortage notices?,multi_step,multi_step_01,train
+What information is available on drug availability?,semantic_search,semantic_search_03,validation
+Display the FDA record D-0001-2018,exact_lookup,exact_lookup_05,train
+FDA recall reference: D-0002-2016,exact_lookup,exact_lookup_19,train

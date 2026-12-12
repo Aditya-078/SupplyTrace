@@ -1,3 +1,13 @@
+import sys
+from pathlib import Path
+
+sys.path.insert(
+    0,
+    str(Path(__file__).resolve().parents[2])
+)
+
+from src.intent.classifier import IntentClassifier
+
 from hybrid import HybridSearch
 from bm25 import get_document
 from structured import search_relationships, search_temporal
@@ -73,6 +83,121 @@ def route_query(query):
     }
 
 
+
+def intelligent_route(query, classifier):
+
+    prediction = classifier.predict(query)
+
+    intent = prediction["intent"]
+
+    routing = {
+        "intent": intent,
+        "confidence": prediction["confidence"],
+        "method": prediction["method"],
+        "query": query,
+    }
+
+    text = query.strip().lower()
+
+    recall = re.search(
+        RECALL_PATTERN,
+        query,
+        re.IGNORECASE
+    )
+
+    ndc = re.search(NDC_PATTERN, query)
+
+    # Preserve complex investigation requests.
+    if intent == "multi_step":
+
+        routing["route"] = "multi_step"
+        return routing
+
+    # Explicit recall attribute requests.
+    if recall:
+
+        predicates = [
+            (r"\b(?:why|reason|cause)\b",
+             "HAS_RECALL_REASON"),
+
+            (r"\b(?:classification|class)\b",
+             "HAS_RECALL_CLASS"),
+
+            (r"\b(?:company|firm)\b",
+             "RECALLING_FIRM_OF"),
+
+            (r"\b(?:status)\b",
+             "HAS_STATUS"),
+
+            (r"\b(?:which drug|what drug)\b",
+             "AFFECTS_DRUG"),
+        ]
+
+        for pattern, predicate in predicates:
+
+            if re.search(pattern, text):
+
+                routing.update({
+                    "intent": "relationship_search",
+                    "route": "relationship",
+                    "entity": recall.group(),
+                    "predicate": predicate,
+                    "method": "structured_rule",
+                    "confidence": None,
+                })
+
+                return routing
+
+    if intent == "unsupported":
+
+        routing["route"] = "unsupported"
+        return routing
+
+    if intent == "exact_lookup" and (recall or ndc):
+
+        routing.update({
+            "route": "bm25",
+            "query": (
+                recall.group() if recall else ndc.group()
+            ),
+        })
+
+        return routing
+
+    if intent == "temporal_search":
+
+        # Remove identifiers before extracting years.
+        date_text = re.sub(
+            RECALL_PATTERN,
+            "",
+            query,
+            flags=re.IGNORECASE
+        )
+
+        years = [
+            int(year)
+            for year in re.findall(
+                YEAR_PATTERN, date_text
+            )
+        ]
+
+        if years:
+
+            routing.update({
+                "route": "temporal",
+                "start_year": min(years),
+                "end_year": max(years),
+            })
+
+            return routing
+
+    # Use hybrid retrieval when structured parameters
+    # cannot yet be reliably extracted.
+    routing["route"] = "hybrid"
+
+    return routing
+
+
 def router_demo():
 
     queries = [
@@ -101,11 +226,21 @@ class AdaptiveSearch:
     def __init__(self):
 
         self.hybrid = HybridSearch()
+        self.classifier = IntentClassifier()
+        self.last_routing = None
 
     def search(self, query, top_k=5):
 
-        routing = route_query(query)
+        routing = intelligent_route(
+            query, self.classifier
+        )
+
+        self.last_routing = routing
+
         route = routing["route"]
+
+        if route in ("unsupported", "multi_step"):
+            return route, []
 
         if route == "bm25":
 
@@ -143,8 +278,11 @@ class AdaptiveSearch:
             )
 
             keyword = re.sub(
-                r"\b(?:find|show|me|list|recalls?|"
-                r"shortages?|between|from|to|and|"
+                r"\b(?:find|show|me|list|retrieve|get|"
+                r"search|display|fda|recalls?|"
+                r"shortages?|notices?|records?|"
+                r"documents?|published|issued|"
+                r"reported|between|from|to|and|"
                 r"in|during|the|of|for)\b",
                 "",
                 keyword,

@@ -37,3 +37,9 @@ Thumbs.db
 # Generated semantic index
 data/processed/embeddings/
 data/test_uploads/
+
+# Fine-tuned transformer weights
+models/intent_distilbert/
+
+# Fine-tuned transformer weights
+models/intent_distilbert/
