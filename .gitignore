@@ -36,3 +36,4 @@ Thumbs.db
 *.log
 # Generated semantic index
 data/processed/embeddings/
+data/test_uploads/
