@@ -153,9 +153,29 @@ class InvestigationPipeline:
 
         if recall:
 
-            return normalize(recall.group()) == normalize(
-                record.get("recall_number")
-            )
+            original_id = record.get("recall_number")
+
+            if original_id:
+
+                return (
+                    normalize(recall.group())
+                    == normalize(original_id)
+                )
+
+            if document.get("source_name") == "User upload":
+
+                identifiers = re.findall(
+                    r"\bRecall\s+number\s*:\s*(D-\d{1,4}-\d{4})\b",
+                    document.get("text") or "",
+                    flags=re.IGNORECASE
+                )
+
+                return normalize(recall.group()) in {
+                    normalize(identifier)
+                    for identifier in identifiers
+                }
+
+            return False
 
         ndc = re.search(
             r"\b\d{4,5}-\d{3,4}-\d{1,2}\b",
@@ -505,7 +525,7 @@ class InvestigationPipeline:
             and route not in ("unsupported", "multi_step")
         ):
 
-            retry_k = max(top_k * 3, 15)
+            retry_k = min(max(top_k * 3, 15), 20)
 
             route, results = self.search.search(
                 query,

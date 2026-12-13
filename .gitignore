@@ -43,3 +43,7 @@ models/intent_distilbert/
 
 # Fine-tuned transformer weights
 models/intent_distilbert/
+
+data/uploads/
+
+data/ui_test/

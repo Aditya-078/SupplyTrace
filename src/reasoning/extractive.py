@@ -15,6 +15,20 @@ def extract_evidence(
     candidates = []
     seen = set()
 
+    # Narrow entity-specific query constraint.
+
+    entity_match = re.search(
+        r"\bfind information about\s+(.+?)[?.!]*$",
+        query,
+        flags=re.IGNORECASE
+    )
+
+    target_entity = (
+        normalize(entity_match.group(1))
+        if entity_match
+        else None
+    )
+
     for document in documents:
 
         text = document.get("text") or ""
@@ -35,6 +49,16 @@ def extract_evidence(
 
             if key in seen:
                 continue
+
+            if target_entity:
+
+                if not re.search(
+                    r"(?<!\w)"
+                    + re.escape(target_entity)
+                    + r"(?!\w)",
+                    key
+                ):
+                    continue
 
             seen.add(key)
 

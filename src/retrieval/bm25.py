@@ -232,7 +232,12 @@ import argparse
 
 
 
-DB_PATH = "data/processed/supplytrace.db"
+import os
+
+DB_PATH = os.environ.get(
+    "SUPPLYTRACE_DB",
+    "data/processed/supplytrace.db"
+)
 
 
 def load_documents():

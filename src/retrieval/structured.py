@@ -4,7 +4,12 @@ import argparse
 import sqlite3
 import time
 
-DB_PATH = "data/processed/supplytrace.db"
+import os
+
+DB_PATH = os.environ.get(
+    "SUPPLYTRACE_DB",
+    "data/processed/supplytrace.db"
+)
 
 
 def search_relationships(entity, predicate=None, top_k=10):
@@ -121,7 +126,12 @@ import argparse
 import sqlite3
 import time
 
-DB_PATH = "data/processed/supplytrace.db"
+import os
+
+DB_PATH = os.environ.get(
+    "SUPPLYTRACE_DB",
+    "data/processed/supplytrace.db"
+)
 
 
 def search_temporal(
