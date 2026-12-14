@@ -3,13 +3,14 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+.ipynb_checkpoints/
 
-# Environment variables and credentials
+# Credentials
 .env
 .env.*
 !.env.example
 
-# Raw datasets
+# Raw datasets - review before committing
 data/raw/json/*.json
 data/raw/pdf/*.pdf
 
@@ -19,12 +20,22 @@ data/processed/*.db-*
 data/processed/*.npy
 data/processed/*.npz
 data/processed/*.pkl
+data/processed/embeddings/
 
-# Trained models
+# Trained model artifacts
 models/*.joblib
 models/*.pt
 models/*.bin
 models/*.safetensors
+models/intent_distilbert/
+
+# Temporary data
+data/test_uploads/
+data/uploads/
+data/ui_test/
+
+# Backup files
+*.bak
 
 # IDE and system files
 .vscode/
@@ -32,18 +43,10 @@ models/*.safetensors
 .DS_Store
 Thumbs.db
 
-# Logs
+# Logs and archives
 *.log
-# Generated semantic index
-data/processed/embeddings/
-data/test_uploads/
+*.zip
 
-# Fine-tuned transformer weights
-models/intent_distilbert/
-
-# Fine-tuned transformer weights
-models/intent_distilbert/
-
-data/uploads/
-
-data/ui_test/
+# Local report generation files
+/generate_technical_report.py
+/docs/AI_Usage_Documentation.md

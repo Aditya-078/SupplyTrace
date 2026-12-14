@@ -1,0 +1,439 @@
+{
+  "benchmark_sha256": "97a816d2b815c2272306635337416fdb99d7f11d10ed13664e9445d11a6ceec4",
+  "reviewed_at": "2026-12-13T12:40:59.114979+00:00",
+  "review_method": {
+    "method": "Structured comparisons and AI-assisted content review with developer confirmation",
+    "reviewed_at": "2026-12-13T12:40:59.114979+00:00",
+    "developer_confirmed": true,
+    "independent_human_annotation": false,
+    "content_reviewed_queries": 15,
+    "structured_assessment_queries": 45,
+    "rubric": {
+      "correct": 1.0,
+      "partial": 0.5,
+      "incorrect": 0.0
+    }
+  },
+  "assessments": [
+    {
+      "id": "Q001",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "reference_field_comparison"
+    },
+    {
+      "id": "Q002",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "reference_field_comparison"
+    },
+    {
+      "id": "Q003",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "reference_field_comparison"
+    },
+    {
+      "id": "Q004",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "reference_field_comparison"
+    },
+    {
+      "id": "Q005",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "reference_field_comparison"
+    },
+    {
+      "id": "Q006",
+      "label": "incorrect",
+      "score": 0.0,
+      "reason": "Relevant NDC record retrieved, but answer omits requested drug and shortage status.",
+      "method": "ai_assisted_developer_confirmed_review"
+    },
+    {
+      "id": "Q007",
+      "label": "incorrect",
+      "score": 0.0,
+      "reason": "General shortage passages instead of the requested Dexmedetomidine record.",
+      "method": "ai_assisted_developer_confirmed_review"
+    },
+    {
+      "id": "Q008",
+      "label": "incorrect",
+      "score": 0.0,
+      "reason": "General shortage passages instead of the requested Dextrose record.",
+      "method": "ai_assisted_developer_confirmed_review"
+    },
+    {
+      "id": "Q009",
+      "label": "incorrect",
+      "score": 0.0,
+      "reason": "General shortage passages instead of the requested Methylphenidate record.",
+      "method": "ai_assisted_developer_confirmed_review"
+    },
+    {
+      "id": "Q010",
+      "label": "incorrect",
+      "score": 0.0,
+      "reason": "General shortage passages instead of the requested Clonazepam record.",
+      "method": "ai_assisted_developer_confirmed_review"
+    },
+    {
+      "id": "Q011",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "structured_claim_comparison"
+    },
+    {
+      "id": "Q012",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "structured_claim_comparison"
+    },
+    {
+      "id": "Q013",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "structured_claim_comparison"
+    },
+    {
+      "id": "Q014",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "structured_claim_comparison"
+    },
+    {
+      "id": "Q015",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "structured_claim_comparison"
+    },
+    {
+      "id": "Q016",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "structured_claim_comparison"
+    },
+    {
+      "id": "Q017",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "structured_claim_comparison"
+    },
+    {
+      "id": "Q018",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "structured_claim_comparison"
+    },
+    {
+      "id": "Q019",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "structured_claim_comparison"
+    },
+    {
+      "id": "Q020",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "structured_claim_comparison"
+    },
+    {
+      "id": "Q021",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "temporal_evidence_completeness"
+    },
+    {
+      "id": "Q022",
+      "label": "partial",
+      "score": 0.5,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "temporal_evidence_completeness"
+    },
+    {
+      "id": "Q023",
+      "label": "partial",
+      "score": 0.5,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "temporal_evidence_completeness"
+    },
+    {
+      "id": "Q024",
+      "label": "partial",
+      "score": 0.5,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "temporal_evidence_completeness"
+    },
+    {
+      "id": "Q025",
+      "label": "partial",
+      "score": 0.5,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "temporal_evidence_completeness"
+    },
+    {
+      "id": "Q026",
+      "label": "partial",
+      "score": 0.5,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "temporal_evidence_completeness"
+    },
+    {
+      "id": "Q027",
+      "label": "partial",
+      "score": 0.5,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "temporal_evidence_completeness"
+    },
+    {
+      "id": "Q028",
+      "label": "partial",
+      "score": 0.5,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "temporal_evidence_completeness"
+    },
+    {
+      "id": "Q029",
+      "label": "partial",
+      "score": 0.5,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "temporal_evidence_completeness"
+    },
+    {
+      "id": "Q030",
+      "label": "partial",
+      "score": 0.5,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "temporal_evidence_completeness"
+    },
+    {
+      "id": "Q031",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "abstention_policy"
+    },
+    {
+      "id": "Q032",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "abstention_policy"
+    },
+    {
+      "id": "Q033",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "abstention_policy"
+    },
+    {
+      "id": "Q034",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "abstention_policy"
+    },
+    {
+      "id": "Q035",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "abstention_policy"
+    },
+    {
+      "id": "Q036",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "abstention_policy"
+    },
+    {
+      "id": "Q037",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "abstention_policy"
+    },
+    {
+      "id": "Q038",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "abstention_policy"
+    },
+    {
+      "id": "Q039",
+      "label": "partial",
+      "score": 0.5,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "abstention_policy"
+    },
+    {
+      "id": "Q040",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "abstention_policy"
+    },
+    {
+      "id": "Q041",
+      "label": "incorrect",
+      "score": 0.0,
+      "reason": "Relevant topic retrieved but the expected count of 330 is absent.",
+      "method": "ai_assisted_developer_confirmed_review"
+    },
+    {
+      "id": "Q042",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Explicitly states four new shortages in calendar year 2025.",
+      "method": "ai_assisted_developer_confirmed_review"
+    },
+    {
+      "id": "Q043",
+      "label": "incorrect",
+      "score": 0.0,
+      "reason": "Temporal routing returned no evidence; expected count of 167 absent.",
+      "method": "ai_assisted_developer_confirmed_review"
+    },
+    {
+      "id": "Q044",
+      "label": "incorrect",
+      "score": 0.0,
+      "reason": "Temporal routing returned no evidence; expected count of 1424 absent.",
+      "method": "ai_assisted_developer_confirmed_review"
+    },
+    {
+      "id": "Q045",
+      "label": "incorrect",
+      "score": 0.0,
+      "reason": "Temporal routing returned no evidence; expected count of 224 absent.",
+      "method": "ai_assisted_developer_confirmed_review"
+    },
+    {
+      "id": "Q046",
+      "label": "incorrect",
+      "score": 0.0,
+      "reason": "Returns submission count and statutory text, not the inspection count of 10. Footnote markers are not answer values.",
+      "method": "ai_assisted_developer_confirmed_review"
+    },
+    {
+      "id": "Q047",
+      "label": "incorrect",
+      "score": 0.0,
+      "reason": "Relevant discussion of FDA forms, but expected count of 2590 absent.",
+      "method": "ai_assisted_developer_confirmed_review"
+    },
+    {
+      "id": "Q048",
+      "label": "incorrect",
+      "score": 0.0,
+      "reason": "Temporal routing returned no evidence; expected frequency of 30 absent.",
+      "method": "ai_assisted_developer_confirmed_review"
+    },
+    {
+      "id": "Q049",
+      "label": "partial",
+      "score": 0.5,
+      "reason": "Explains prevention and mitigation, but omits explicit additional time, manufacturer collaboration and maintenance of treatment options.",
+      "method": "ai_assisted_developer_confirmed_review"
+    },
+    {
+      "id": "Q050",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Explains FDA-DEA coordination and possible manufacturer quota increase.",
+      "method": "ai_assisted_developer_confirmed_review"
+    },
+    {
+      "id": "Q051",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "multi_step_reference_and_verification"
+    },
+    {
+      "id": "Q052",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "multi_step_reference_and_verification"
+    },
+    {
+      "id": "Q053",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "multi_step_reference_and_verification"
+    },
+    {
+      "id": "Q054",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "multi_step_reference_and_verification"
+    },
+    {
+      "id": "Q055",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "multi_step_reference_and_verification"
+    },
+    {
+      "id": "Q056",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "multi_step_reference_and_verification"
+    },
+    {
+      "id": "Q057",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "multi_step_reference_and_verification"
+    },
+    {
+      "id": "Q058",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "multi_step_reference_and_verification"
+    },
+    {
+      "id": "Q059",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "multi_step_reference_and_verification"
+    },
+    {
+      "id": "Q060",
+      "label": "correct",
+      "score": 1.0,
+      "reason": "Retained structured or abstention assessment after answer review.",
+      "method": "multi_step_reference_and_verification"
+    }
+  ]
+}

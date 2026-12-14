@@ -1,0 +1,47 @@
+{
+  "total_queries": 60,
+  "distinct_queries": 60,
+  "category_distribution": {
+    "exact_lookup": 10,
+    "relationship_search": 10,
+    "temporal_search": 10,
+    "insufficient_evidence": 5,
+    "unsupported": 5,
+    "semantic_search": 10,
+    "multi_step": 10
+  },
+  "intent_queries_checked": 600,
+  "exact_overlaps": [],
+  "similar_queries": [
+    {
+      "id": "Q011",
+      "query": "What was the reason for recall D-0372-2019?",
+      "similar_query": "What was the reason for recall D-0232-2019?",
+      "split": "test",
+      "similarity": 0.9762
+    },
+    {
+      "id": "Q015",
+      "query": "What was the reason for recall D-0053-2025?",
+      "similar_query": "What was the reason for recall D-0001-2024?",
+      "split": "test",
+      "similarity": 0.9286
+    },
+    {
+      "id": "Q019",
+      "query": "What was the reason for recall D-419-2014?",
+      "similar_query": "What was the reason for recall D-0001-2017?",
+      "split": "test",
+      "similarity": 0.9157
+    }
+  ],
+  "total_reference_occurrences": 499,
+  "unique_reference_documents": 488,
+  "errors": [],
+  "warnings": [
+    "3 similar query pairs require review."
+  ],
+  "automated_audit_passed": true,
+  "manual_review_completed": false,
+  "benchmark_frozen": false
+}

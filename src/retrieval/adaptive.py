@@ -34,6 +34,86 @@ NDC_PATTERN = r"\b\d{4,5}-\d{3,4}-\d{1,2}\b"
 YEAR_PATTERN = r"\b(?:19|20)\d{2}\b"
 
 
+
+def extract_temporal_constraints(query):
+    text = query.strip().lower()
+
+    # Identifier years are not temporal constraints.
+    text = re.sub(RECALL_PATTERN, "", text, flags=re.IGNORECASE)
+    text = re.sub(NDC_PATTERN, "", text)
+
+    years = [
+        int(year)
+        for year in re.findall(YEAR_PATTERN, text)
+    ]
+
+    if not years:
+        return None
+
+    # Identify the requested document source.
+    recall = bool(re.search(
+        r"\brecall(?:s|ed)?\b", text
+    ))
+
+    shortage = bool(re.search(
+        r"\bshortages?\b", text
+    ))
+
+    if recall and shortage:
+        return None
+
+    if recall:
+        source_type = "drug_recall"
+    elif shortage:
+        source_type = "drug_shortage"
+    else:
+        return None
+
+    # Require explicit temporal language.
+    if not re.search(
+        r"\b(?:in|during|between|from|published|"
+        r"reported|issued)\s+(?:19|20)\d{2}\b",
+        text
+    ):
+        return None
+
+    # Remove dates and question scaffolding.
+    keyword = re.sub(YEAR_PATTERN, "", text)
+
+    keyword = re.sub(
+        r"\b(?:what|which|was|were|is|are|"
+        r"find|show|me|list|retrieve|get|"
+        r"search|display|fda|all|"
+        r"recall|recalls|recalled|"
+        r"shortage|shortages|notices?|"
+        r"records?|documents?|published|issued|"
+        r"reported|occurred|between|from|to|and|"
+        r"in|during|the|of|for)\b",
+        "",
+        keyword
+    )
+
+    keyword = " ".join(
+        keyword.strip(" ?.,").split()
+    )
+
+    # Generic nouns do not identify a specific drug.
+    if keyword in {
+        "drug", "drugs",
+        "medicine", "medicines",
+        "product", "products",
+        "pharmaceutical", "pharmaceuticals"
+    }:
+        keyword = ""
+
+    return {
+        "start_year": min(years),
+        "end_year": max(years),
+        "source_type": source_type,
+        "keyword": keyword
+    }
+
+
 def route_query(query):
 
     text = query.strip().lower()
@@ -193,6 +273,25 @@ def intelligent_route(query, classifier):
         })
 
         return routing
+
+    # Explicit temporal record constraints take
+    # priority over statistical intent classification.
+    if not recall and not ndc:
+
+        temporal = extract_temporal_constraints(query)
+
+        if temporal is not None:
+
+            routing.update(temporal)
+
+            routing.update({
+                "intent": "temporal_search",
+                "route": "temporal",
+                "method": "explicit_temporal_rule",
+                "confidence": None
+            })
+
+            return routing
 
     if intent == "unsupported":
 
@@ -371,6 +470,12 @@ class AdaptiveSearch:
 
             elif "shortage" in query.lower():
                 source_type = "drug_shortage"
+
+            # Reuse the same constraints established
+            # during routing.
+            if "keyword" in routing:
+                keyword = routing["keyword"]
+                source_type = routing["source_type"]
 
             results = search_temporal(
                 keyword,

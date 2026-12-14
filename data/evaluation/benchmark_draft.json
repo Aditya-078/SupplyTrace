@@ -1,0 +1,1516 @@
+{
+  "benchmark_status": "draft",
+  "seed": 42,
+  "ground_truth_method": "Original FDA records and manual review",
+  "queries": [
+    {
+      "id": "Q001",
+      "category": "exact_lookup",
+      "query": "Retrieve FDA recall D-1176-2023",
+      "expected_answer": {
+        "recall_number": "D-1176-2023",
+        "recalling_firm": "HUMANRACE",
+        "classification": "Class II"
+      },
+      "relevant_document_ids": [
+        "3377ad5f29a4fa0a52c3be9d"
+      ],
+      "review_required": false
+    },
+    {
+      "id": "Q002",
+      "category": "exact_lookup",
+      "query": "Retrieve FDA recall D-0061-2022",
+      "expected_answer": {
+        "recall_number": "D-0061-2022",
+        "recalling_firm": "First Royal Care Co. LLC, dba Red Mountain Compounding Pharmacy",
+        "classification": "Class II"
+      },
+      "relevant_document_ids": [
+        "0b9052ee3c8ab78bbfdd6851"
+      ],
+      "review_required": false
+    },
+    {
+      "id": "Q003",
+      "category": "exact_lookup",
+      "query": "Retrieve FDA recall D-1242-2015",
+      "expected_answer": {
+        "recall_number": "D-1242-2015",
+        "recalling_firm": "Hospira Inc.",
+        "classification": "Class II"
+      },
+      "relevant_document_ids": [
+        "7f4930fb1518ef7e0b48ab68"
+      ],
+      "review_required": false
+    },
+    {
+      "id": "Q004",
+      "category": "exact_lookup",
+      "query": "Retrieve FDA recall D-1012-2023",
+      "expected_answer": {
+        "recall_number": "D-1012-2023",
+        "recalling_firm": "Central Admixture Pharmacy Services, Inc.",
+        "classification": "Class II"
+      },
+      "relevant_document_ids": [
+        "712ee99d1a0df61d9f58cde8"
+      ],
+      "review_required": false
+    },
+    {
+      "id": "Q005",
+      "category": "exact_lookup",
+      "query": "Retrieve FDA recall D-0887-2023",
+      "expected_answer": {
+        "recall_number": "D-0887-2023",
+        "recalling_firm": "Homeocare Laboratories, Inc.",
+        "classification": "Class II"
+      },
+      "relevant_document_ids": [
+        "67481b994b224d08296beb8f"
+      ],
+      "review_required": false
+    },
+    {
+      "id": "Q006",
+      "category": "exact_lookup",
+      "query": "Find drug shortage records for NDC 0378-9651-32",
+      "expected_answer": {
+        "package_ndc": "0378-9651-32",
+        "shortage_records": [
+          {
+            "drug": "Travoprost Ophthalmic Solution",
+            "status": "To Be Discontinued"
+          }
+        ]
+      },
+      "relevant_document_ids": [
+        "27aeccb5115aad27b23ebde9"
+      ],
+      "review_required": false
+    },
+    {
+      "id": "Q007",
+      "category": "exact_lookup",
+      "query": "Find drug shortage records for NDC 72572-127-10",
+      "expected_answer": {
+        "package_ndc": "72572-127-10",
+        "shortage_records": [
+          {
+            "drug": "Dexmedetomidine Hydrochloride Injection",
+            "status": "Current"
+          }
+        ]
+      },
+      "relevant_document_ids": [
+        "80317166710ae607db779cf6"
+      ],
+      "review_required": false
+    },
+    {
+      "id": "Q008",
+      "category": "exact_lookup",
+      "query": "Find drug shortage records for NDC 0338-0017-03",
+      "expected_answer": {
+        "package_ndc": "0338-0017-03",
+        "shortage_records": [
+          {
+            "drug": "Dextrose Monohydrate 5% Injection",
+            "status": "Current"
+          }
+        ]
+      },
+      "relevant_document_ids": [
+        "8f53f4ddb7e2446b6df4195c"
+      ],
+      "review_required": false
+    },
+    {
+      "id": "Q009",
+      "category": "exact_lookup",
+      "query": "Find drug shortage records for NDC 68025-098-10",
+      "expected_answer": {
+        "package_ndc": "68025-098-10",
+        "shortage_records": [
+          {
+            "drug": "Methylphenidate Hydrochloride Tablet, Extended Release",
+            "status": "Current"
+          }
+        ]
+      },
+      "relevant_document_ids": [
+        "5a1540aa7bd81c159b2079c3"
+      ],
+      "review_required": false
+    },
+    {
+      "id": "Q010",
+      "category": "exact_lookup",
+      "query": "Find drug shortage records for NDC 72888-152-05",
+      "expected_answer": {
+        "package_ndc": "72888-152-05",
+        "shortage_records": [
+          {
+            "drug": "Clonazepam Tablet",
+            "status": "Resolved"
+          }
+        ]
+      },
+      "relevant_document_ids": [
+        "de8dba1d08ba1a6f4fa37e7a"
+      ],
+      "review_required": false
+    },
+    {
+      "id": "Q011",
+      "category": "relationship_search",
+      "query": "What was the reason for recall D-0372-2019?",
+      "expected_answer": {
+        "recall_number": "D-0372-2019",
+        "field": "reason_for_recall",
+        "value": "Presence of Particulate Matter:  Foreign matter identified as glass detected in Vecuronium Bromide for Injection."
+      },
+      "relevant_document_ids": [
+        "fb3a30d9552300c8bd77b85b"
+      ],
+      "review_required": false
+    },
+    {
+      "id": "Q012",
+      "category": "relationship_search",
+      "query": "What is the classification of recall D-712-2013?",
+      "expected_answer": {
+        "recall_number": "D-712-2013",
+        "field": "classification",
+        "value": "Class II"
+      },
+      "relevant_document_ids": [
+        "27af6e372beab042edfe8bc6"
+      ],
+      "review_required": false
+    },
+    {
+      "id": "Q013",
+      "category": "relationship_search",
+      "query": "Which company issued recall D-0590-2016?",
+      "expected_answer": {
+        "recall_number": "D-0590-2016",
+        "field": "recalling_firm",
+        "value": "Pharmakon Pharmaceuticals"
+      },
+      "relevant_document_ids": [
+        "c2e41c42db06e1dc7e4a51e2"
+      ],
+      "review_required": false
+    },
+    {
+      "id": "Q014",
+      "category": "relationship_search",
+      "query": "What is the status of recall D-0397-2015?",
+      "expected_answer": {
+        "recall_number": "D-0397-2015",
+        "field": "status",
+        "value": "Terminated"
+      },
+      "relevant_document_ids": [
+        "0e9b856c9f23f2e079672b77"
+      ],
+      "review_required": false
+    },
+    {
+      "id": "Q015",
+      "category": "relationship_search",
+      "query": "What was the reason for recall D-0053-2025?",
+      "expected_answer": {
+        "recall_number": "D-0053-2025",
+        "field": "reason_for_recall",
+        "value": "CGMP Deviations: Active pharmaceutical ingredient was sourced from an unapproved vendor"
+      },
+      "relevant_document_ids": [
+        "0dc71bf7b7e1e9027ca0960b"
+      ],
+      "review_required": false
+    },
+    {
+      "id": "Q016",
+      "category": "relationship_search",
+      "query": "What is the classification of recall D-0478-2023?",
+      "expected_answer": {
+        "recall_number": "D-0478-2023",
+        "field": "classification",
+        "value": "Class II"
+      },
+      "relevant_document_ids": [
+        "2b2ad3fd1df02ae3ff95eca2"
+      ],
+      "review_required": false
+    },
+    {
+      "id": "Q017",
+      "category": "relationship_search",
+      "query": "Which company issued recall D-0798-2020?",
+      "expected_answer": {
+        "recall_number": "D-0798-2020",
+        "field": "recalling_firm",
+        "value": "RemedyRepack Inc."
+      },
+      "relevant_document_ids": [
+        "6550f8040d07d501e93f2a6e"
+      ],
+      "review_required": false
+    },
+    {
+      "id": "Q018",
+      "category": "relationship_search",
+      "query": "What is the status of recall D-0450-2018?",
+      "expected_answer": {
+        "recall_number": "D-0450-2018",
+        "field": "status",
+        "value": "Terminated"
+      },
+      "relevant_document_ids": [
+        "6bf52cbc0a0bd617a5d19546"
+      ],
+      "review_required": false
+    },
+    {
+      "id": "Q019",
+      "category": "relationship_search",
+      "query": "What was the reason for recall D-419-2014?",
+      "expected_answer": {
+        "recall_number": "D-419-2014",
+        "field": "reason_for_recall",
+        "value": "Lack of Assurance of Sterility: All unexpired sterile compounded human and veterinary products are being recalled because they were compounded in the same environment and under the same practices as another product found to be non-sterile and therefore sterility cannot be assured."
+      },
+      "relevant_document_ids": [
+        "e85b62cb46f96662d746eea4"
+      ],
+      "review_required": false
+    },
+    {
+      "id": "Q020",
+      "category": "relationship_search",
+      "query": "What is the classification of recall D-1009-2022?",
+      "expected_answer": {
+        "recall_number": "D-1009-2022",
+        "field": "classification",
+        "value": "Class II"
+      },
+      "relevant_document_ids": [
+        "0c4d9db664eb1923f8311386"
+      ],
+      "review_required": false
+    },
+    {
+      "id": "Q021",
+      "category": "temporal_search",
+      "query": "Find Amoxicillin recalls published between 2018 and 2022",
+      "expected_answer": {
+        "drug": "Amoxicillin",
+        "start_year": 2018,
+        "end_year": 2022,
+        "matching_records": 4
+      },
+      "relevant_document_ids": [
+        "8788577dac342f12d2165063",
+        "8a130e390d4d18e73b5dd2c7",
+        "8fcf4f80325715aab1ad392a",
+        "9fc9e52412bf7d6bbbaa7d11"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q022",
+      "category": "temporal_search",
+      "query": "Find Ibuprofen recalls published between 2015 and 2020",
+      "expected_answer": {
+        "drug": "Ibuprofen",
+        "start_year": 2015,
+        "end_year": 2020,
+        "matching_records": 41
+      },
+      "relevant_document_ids": [
+        "01481f691f57716c1c10413d",
+        "0150668dea07bd8b8c49baf6",
+        "1406b2f454f31d95d4b7e104",
+        "22d8c0848d0862267c71d6ab",
+        "345b3dbddc80a644b3e15951",
+        "365f4f6920c08f51c4ed67e9",
+        "3d4a5148d1ce9fc1d0bea8c6",
+        "429650d09f3b6d787759ea75",
+        "464d6d6b503189282a4c646f",
+        "46c13eb7e113cd0126903a53",
+        "4f994c686c3e261858b5b2d9",
+        "59a08d713d33d4405c3d246d",
+        "615db5a7998b3ef0743444a6",
+        "670b4a6f93921cf12bd42fa5",
+        "69d5c8da78d378635e846f29",
+        "7b3d7578bbad095edb62a06c",
+        "7bee04145c2a66f1feb83ebe",
+        "861c993a88b7872ceb4fc5c1",
+        "9049955240a8df929c86b0b2",
+        "9192460f06733ad6d155cb41",
+        "a54725e37474c2226fe9b4ec",
+        "b2a7affec431b1cddfd5a279",
+        "b3a6958a8b3b9819882e2285",
+        "b7c1c7029674048adbdd64ec",
+        "baedd93f07b3a9097c60021a",
+        "befccc665d9d24b78c9a68a8",
+        "c517de37ce14a6f29a9b5f43",
+        "c97eb60ca1e0585ad6ac385a",
+        "cacb9d4c0f7ab6880afba42b",
+        "cd772f1c47e9b32f8d3ff17d",
+        "cf463a26b78ed40625b4279b",
+        "d396acf74f05e15515bf8669",
+        "d4f7ffe2381ea680017071f4",
+        "dc119d7fe3eb32a32ff2e63e",
+        "e023cfb3e904f4b789a373f6",
+        "e5314e58d6e3e65dfaf1b2be",
+        "e73af4c3a7d85d4e931c5762",
+        "e78bf0f370a1f36c748c5f1a",
+        "eb38bc9ae242667842a78521",
+        "f561fc552dc97d4f00b5f7ad",
+        "fe3fe26a20ee5977f79008c7"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q023",
+      "category": "temporal_search",
+      "query": "Find Metformin recalls published between 2019 and 2022",
+      "expected_answer": {
+        "drug": "Metformin",
+        "start_year": 2019,
+        "end_year": 2022,
+        "matching_records": 60
+      },
+      "relevant_document_ids": [
+        "01b747307e8aff2c0f0c886a",
+        "0819e9621c278821b1e1cb28",
+        "0b24f7c4ee2b700d5700a699",
+        "16746ad73a87cbafcd0b4f0b",
+        "188518b819d88e29c5920298",
+        "1aeb8bc31d790625d00d4e5b",
+        "1debf9a7da0bada3b75f2295",
+        "2056b27c4a1d37e043154218",
+        "2fb3c668c46e279aa10c4a3f",
+        "37ceb230b558e0e88864b6de",
+        "3c649d49b185e78bee93dadb",
+        "3ec7ab3a70b82b5d1852fc4d",
+        "42f190543d03b8596b7f5248",
+        "44064ad2f45cda04c304d993",
+        "494b91e46f85f90aade71d8c",
+        "4b73e158b91a4078f1ff1b90",
+        "546a1d2042be4949eca68552",
+        "548be3abc16a694a6a2cb947",
+        "54a19c07683a4666406ccf1e",
+        "598870126841d376409d7768",
+        "5c1659dbb4f0a363b2edb24e",
+        "621032376de122c212c0e649",
+        "6e9ffc607477f9f815b56bdc",
+        "7156486918294585ea8f34c7",
+        "75c73d7da22d110e923f674e",
+        "777e1834102986046d25e173",
+        "7cae781083089b732225727d",
+        "7f6ee7853de02067096115ad",
+        "7f81661758eb5a46dc00ad78",
+        "823fb8e6ee39761d83e39061",
+        "82c5a3fd6f11156948f5bed3",
+        "89e51557d2346e2cfe48b5fc",
+        "8bc723baee054ea523a6a3c4",
+        "9172e5f7abe62cbffbb8bbeb",
+        "99aa57b172fe0adaadda8a6a",
+        "9a0d37e7af6ad44e196c98ab",
+        "9b3fb03599d5b76a052e4f32",
+        "a1fc0a3f8918080da0dd451f",
+        "a257194953d67a8ea49efe42",
+        "a27b45169a8eadee5ed6414c",
+        "a437cae7cef991812594356c",
+        "a4a838fc6e8ffce9f6901ab5",
+        "b3370b68b1552e1c2578ec23",
+        "b630c0a3e7fe444b158de657",
+        "b6be749346026f4741b64e71",
+        "b718d05c3444993a142f2d36",
+        "b94f283aef2f1b868806f8af",
+        "bd74631ca1bb3783b56f51d0",
+        "c325e6cbdedb70e1a33a1080",
+        "ce03fa64ad06e491aa77d9b0",
+        "d65718cead218a402820db60",
+        "db3ef67a4c4118214ddd36c4",
+        "dca0e9c7db1cc67d3aa770aa",
+        "dd6865bcae117a56223fb70a",
+        "debafd197d15d694340f3085",
+        "ded69d0ad202a796c2e9649d",
+        "df0d4e7ee5318dc85cd42fd2",
+        "df0db99046cbe4eca9930e23",
+        "e2d2f0c45c9aaf43e32f82f8",
+        "ec706d0b0295b66766c8b22e"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q024",
+      "category": "temporal_search",
+      "query": "Find Lidocaine recalls published between 2021 and 2024",
+      "expected_answer": {
+        "drug": "Lidocaine",
+        "start_year": 2021,
+        "end_year": 2024,
+        "matching_records": 94
+      },
+      "relevant_document_ids": [
+        "0241efecaff7b4ebe67b4777",
+        "046100af2372966cf4967afc",
+        "058a6c3be06fdb42de7f8538",
+        "08d1605d092e2b8d5db39fc5",
+        "098420c7f0bea76f1fa240bc",
+        "0ee252f4d4a48441ea508a6a",
+        "0f320fa59edefe1e0935c94a",
+        "12c2470adc46c687b4239543",
+        "13749a731677d067f08943cd",
+        "15190bfb581d89df9f989e7e",
+        "157fb7a16baafaa13373f4a4",
+        "1959e69dcc069fae78419e93",
+        "1a18799fb8765c344c03e584",
+        "1e4f8c07cde85129ed468bad",
+        "213d64ffd6f6dceb7eb77140",
+        "233d91c4e1dade45abfe3bed",
+        "237d2802eb4e66e49580b605",
+        "25e6a983f9c372978bb124ea",
+        "278a0ee3bf5163ed2627bbeb",
+        "29cf94ea6c8b533b07cbab35",
+        "2d4c11937d166312a7faf18e",
+        "2d7cb3f8d172c961a8d4f5db",
+        "2e825ba9d69a6febbb04d76f",
+        "2e8eabce96498df521240b44",
+        "2f7f132110a4d690dcd300a1",
+        "2f90dbffe07fa180b9b0eb3f",
+        "304f56a91ed1662c463d935c",
+        "32c67e591da0b84fab004984",
+        "3579e35f08af845410e01253",
+        "3c17538020cbdeebddeeb6b5",
+        "3c1d279187343a55fb651fb4",
+        "3de571fb518857d87a1198ec",
+        "3ede6cb953cb80d4a0662b76",
+        "40dec63b8803533d0688e1f0",
+        "4543605da282fe067b952f87",
+        "4ba6b2b695b8130488cd714d",
+        "4d20499edbeaa40e3e729450",
+        "508ccb026afdb7593a7993f0",
+        "59385b1fbf87579c079f94d1",
+        "5d6644dc57b7b086ecee08d1",
+        "5e8cc03911ae69fdd665f034",
+        "5f055f2e3d6956f158da1149",
+        "623f24876d88be621d3d8b57",
+        "62a5cac656351660ce656585",
+        "6474f90a7f954087aae43ada",
+        "662bfe14b17aa96e5c9deb27",
+        "692e1316494257294c4eef1f",
+        "6a70e7e58120a8fc144ee2c8",
+        "6cb3c21c3dbe5b6a48812f06",
+        "6e7b0817bbb6eed224a132c8",
+        "6f92e6770bba35be5e209d76",
+        "713a16f8aaa4cff94933af22",
+        "7206713df954f87adf188b69",
+        "72d28c6f6963fcb667a31b27",
+        "75e842a7e9507802648ba5c2",
+        "86d2faa213feebc86a0d8b9f",
+        "879a1a473fd54401af414966",
+        "8b55058c789564e3fecb78fd",
+        "938aba399d86643fcebe1ff9",
+        "9565be4d925fa161f7014e37",
+        "972fbe40ac58d1fed8bc5c5d",
+        "9e0b0b0ccf386b8afeb29dc3",
+        "a080e1f4a72066e899b1e1b0",
+        "a7f59a8c0eb85e31e1cb8eea",
+        "abf7a1fa17e46c11d4ef0d9b",
+        "b1ce0a1aef246e469529749e",
+        "b53b356f1ed3560c3123d503",
+        "b62c5e5b366593c85d14baf0",
+        "b7e122d6a38d2dbbfe69f803",
+        "bebb9b869a3665502818e8ac",
+        "bf78020dad9c8c70731b6301",
+        "c010cf8ba299059386ac83aa",
+        "c6b1c9d5ee34e6662a612385",
+        "c9bac86f59a8de42ca290c95",
+        "ce372958152af3d54c5d3e09",
+        "d2512011da422589613dce2d",
+        "d286233848d3a23fec592c97",
+        "daa22d7cde695e2772f658c3",
+        "dc24bd1faf5381706da8d05c",
+        "de7c1e8e7e9581d3a451837c",
+        "df78e2cc99b2499b1b7ab8d1",
+        "e0e87e1a594f5a4c59399132",
+        "e48bbfa19c1fffb6d7f3cb5a",
+        "e4ee32cd345925e0c31f3ce6",
+        "e5c49b5068fe9ba98b331b26",
+        "e87175f2e2554f581786e950",
+        "f097543c9e4471d1a60811f3",
+        "f121b443232ae396969b0529",
+        "f3317af6b8b634a3cb3bef13",
+        "f5aae6a8b7e9fcac89b3b4d5",
+        "f5fe33e96c92f9ac2bffbd92",
+        "f71d9b32173340caed54f8af",
+        "fb46be245327c0ae22ba7c2d",
+        "fe61c5d496eb54a15626a331"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q025",
+      "category": "temporal_search",
+      "query": "Find Atorvastatin recalls published between 2016 and 2021",
+      "expected_answer": {
+        "drug": "Atorvastatin",
+        "start_year": 2016,
+        "end_year": 2021,
+        "matching_records": 28
+      },
+      "relevant_document_ids": [
+        "0d7ba5f05f4a714fbac7438d",
+        "158bb4626350bf81170b52bf",
+        "1fecfdba45c6684cfa2e4387",
+        "284d3f46d0aa937fa50cca3e",
+        "2abb1bef92fd4e4c0e943499",
+        "2bedb93e59dc08ba5db43f0c",
+        "328ab35fbd78ec2bdc24714b",
+        "35353e88a02d41efdffe64c6",
+        "3618893f7f4b1f401e78a073",
+        "37157fee1331a75d973e9720",
+        "3b99cd44952be65f592a0df4",
+        "3e77def0e9c848f5fdd5bcbd",
+        "5f76eb9014338cac55ed4d34",
+        "6fcbd34981d7c06314f2d8ea",
+        "7773865ea90feef52e05f5d0",
+        "782ec62d1e2390ec82ac9f61",
+        "79a5150d3f8dcd3578e4ed40",
+        "96b925a5ea5263eda6e55449",
+        "a7312ad75644707ebf976cba",
+        "a87354fc62b505ff0a277945",
+        "ae0e78fd43690322d84c63d3",
+        "ce4c5160b556f52ea80366cb",
+        "dce019304eda9a3e86a2982d",
+        "dda1bd3dccb1345fd79344f0",
+        "de5dc867e3bbe16a145aac31",
+        "e9e33adebdad2d4ac7f53b27",
+        "ee1b5268e327c8b8abea8853",
+        "f879c420a679bee91410f663"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q026",
+      "category": "temporal_search",
+      "query": "Find Insulin recalls published between 2020 and 2025",
+      "expected_answer": {
+        "drug": "Insulin",
+        "start_year": 2020,
+        "end_year": 2025,
+        "matching_records": 16
+      },
+      "relevant_document_ids": [
+        "0310ae24750a2eecf9dd16f8",
+        "0ef41bc6c6402dd6bf3a3a32",
+        "37931290524161383ee60f65",
+        "606043a11ac050c8fda238eb",
+        "65d11a2b498a7d10b7c67d85",
+        "ada305b26231928a6468d9e2",
+        "b58e5f67da614bc846cf4523",
+        "c041864b9589b67e25784fc2",
+        "caa6394ecf23a555b9c6598a",
+        "cd8ae57fe0714ef2b918cd1a",
+        "e192f6f626162ac73277f535",
+        "e60d51ec0de03aefc2e3b316",
+        "ee0f7c3e7135d7ccd9fe0170",
+        "f1eab9c5af94e4850c22a84e",
+        "f49d68e52bc13568997b5eaf",
+        "fc91208bf858e6f0beec4b84"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q027",
+      "category": "temporal_search",
+      "query": "Find Aspirin recalls published between 2014 and 2019",
+      "expected_answer": {
+        "drug": "Aspirin",
+        "start_year": 2014,
+        "end_year": 2019,
+        "matching_records": 26
+      },
+      "relevant_document_ids": [
+        "073021debb91fec42f45a432",
+        "1a0129148d80c7d9cc7f98cc",
+        "2c4dad2c3b53776fa9cd27ce",
+        "43deaab9b27c53f75d483271",
+        "480e9fefe63fafecf957feec",
+        "57a6c031718698ba0158b885",
+        "684bcacd1de2c952482d9455",
+        "73e83f759ad2459ee57c20da",
+        "82fd30c9c8d1dbb096eee0de",
+        "874e01fdfd590efb815b645d",
+        "9af1c2770f5c411ddcba1842",
+        "9ce9aa870897b4dc2e253c81",
+        "a19af4784a5c9535a1815ccb",
+        "a4078f1e8353b0cdf1307e66",
+        "a44acd8694cfb53a2a48b748",
+        "a49ae810cdf85f4a68837ddf",
+        "b1a782be30bc7fda2d179ca9",
+        "b388bd894de8afc05ad273d9",
+        "bf9d836eb323b609099245a8",
+        "c97eb60ca1e0585ad6ac385a",
+        "ce69ff6bf64190e4205e6dc0",
+        "e2426a18379c100043a0cefd",
+        "e2bdc09181f75939353e7e3c",
+        "f6818571f7c09e037a0fb1d7",
+        "f781d14fa0b0d774d0a584bb",
+        "ffe0f07503b9f02efb949a88"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q028",
+      "category": "temporal_search",
+      "query": "Find Gabapentin recalls published between 2017 and 2023",
+      "expected_answer": {
+        "drug": "Gabapentin",
+        "start_year": 2017,
+        "end_year": 2023,
+        "matching_records": 10
+      },
+      "relevant_document_ids": [
+        "238d8479e6d9d416667a087e",
+        "38143ebd998cc6caf8267403",
+        "5578721abac20569e9c3597c",
+        "90e0a21fe2633203ce106daf",
+        "a95817ee0859c019a8386c71",
+        "a9cc2e57a0cbd96c648f9187",
+        "b437817b10ac31afde6ef2d5",
+        "c123f0deef4b9e70fc6441a8",
+        "dd7ad8b2fb251ae0186d221a",
+        "f3e465272f05b6fdcefce219"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q029",
+      "category": "temporal_search",
+      "query": "Find Omeprazole recalls published between 2018 and 2024",
+      "expected_answer": {
+        "drug": "Omeprazole",
+        "start_year": 2018,
+        "end_year": 2024,
+        "matching_records": 7
+      },
+      "relevant_document_ids": [
+        "35095caf3bbb7d1fec2dd042",
+        "68d9e0dd0b6fd05b4176d7d6",
+        "7d650c8975d999885530ee3e",
+        "8a59c51517560703efd93b77",
+        "9ee2c71edf727010bb9b01c9",
+        "d8335cd3112c1fe87c3be920",
+        "f0ae489b24027ba4a48a4cae"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q030",
+      "category": "temporal_search",
+      "query": "Find Ciprofloxacin recalls published between 2015 and 2023",
+      "expected_answer": {
+        "drug": "Ciprofloxacin",
+        "start_year": 2015,
+        "end_year": 2023,
+        "matching_records": 16
+      },
+      "relevant_document_ids": [
+        "04beb73d40d7e66baac9d16f",
+        "0b1e79a271802e92f3f893e6",
+        "25072c81b126169a1679c872",
+        "281d54a7b01705d5d9178595",
+        "38f56b55f76c9e8568ae3e2b",
+        "432fe1428530daca1f4c26db",
+        "44f91dbb4aefdbeb24846bd1",
+        "54bfe51320059c558ca7c4f3",
+        "5c7d2341cfa5297730f027b8",
+        "63fae7411c3c715a0fddbaf3",
+        "6a5ada4b73421161b97c5a7c",
+        "7166b7e97e8193183ef472f4",
+        "bc166c9cd66b508f35a6e4b7",
+        "c80cbae7a5284d2117e1035a",
+        "dd03963c698ae9a6c9dd2801",
+        "eb9994e45ffa09f69407a829"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q031",
+      "category": "insufficient_evidence",
+      "query": "Retrieve recall D-8765-1901",
+      "expected_answer": {
+        "expected_status": "insufficient_evidence"
+      },
+      "relevant_document_ids": [],
+      "review_required": false
+    },
+    {
+      "id": "Q032",
+      "category": "insufficient_evidence",
+      "query": "Retrieve recall D-7654-1902",
+      "expected_answer": {
+        "expected_status": "insufficient_evidence"
+      },
+      "relevant_document_ids": [],
+      "review_required": false
+    },
+    {
+      "id": "Q033",
+      "category": "insufficient_evidence",
+      "query": "Retrieve recall D-6543-1903",
+      "expected_answer": {
+        "expected_status": "insufficient_evidence"
+      },
+      "relevant_document_ids": [],
+      "review_required": false
+    },
+    {
+      "id": "Q034",
+      "category": "insufficient_evidence",
+      "query": "Retrieve recall D-5432-1904",
+      "expected_answer": {
+        "expected_status": "insufficient_evidence"
+      },
+      "relevant_document_ids": [],
+      "review_required": false
+    },
+    {
+      "id": "Q035",
+      "category": "insufficient_evidence",
+      "query": "Retrieve recall D-4321-1905",
+      "expected_answer": {
+        "expected_status": "insufficient_evidence"
+      },
+      "relevant_document_ids": [],
+      "review_required": false
+    },
+    {
+      "id": "Q036",
+      "category": "unsupported",
+      "query": "Explain how to play chess",
+      "expected_answer": {
+        "expected_status": "unsupported"
+      },
+      "relevant_document_ids": [],
+      "review_required": false
+    },
+    {
+      "id": "Q037",
+      "category": "unsupported",
+      "query": "Recommend a movie for tonight",
+      "expected_answer": {
+        "expected_status": "unsupported"
+      },
+      "relevant_document_ids": [],
+      "review_required": false
+    },
+    {
+      "id": "Q038",
+      "category": "unsupported",
+      "query": "Write a poem about winter",
+      "expected_answer": {
+        "expected_status": "unsupported"
+      },
+      "relevant_document_ids": [],
+      "review_required": false
+    },
+    {
+      "id": "Q039",
+      "category": "unsupported",
+      "query": "Calculate the area of a triangle",
+      "expected_answer": {
+        "expected_status": "unsupported"
+      },
+      "relevant_document_ids": [],
+      "review_required": false
+    },
+    {
+      "id": "Q040",
+      "category": "unsupported",
+      "query": "How do solar eclipses occur?",
+      "expected_answer": {
+        "expected_status": "unsupported"
+      },
+      "relevant_document_ids": [],
+      "review_required": true
+    },
+    {
+      "id": "Q041",
+      "category": "semantic_search",
+      "query": "How many potential drug shortages did FDA help prevent in 2025?",
+      "expected_answer": {
+        "answer": "330",
+        "source_section": "Executive Summary"
+      },
+      "relevant_document_ids": [
+        "cca2ddc28cac8e904136e4f8"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q042",
+      "category": "semantic_search",
+      "query": "How many new drug shortages were identified in 2025?",
+      "expected_answer": {
+        "answer": "4",
+        "source_section": "Executive Summary"
+      },
+      "relevant_document_ids": [
+        "cca2ddc28cac8e904136e4f8"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q043",
+      "category": "semantic_search",
+      "query": "How many manufacturers submitted shortage notifications in 2025?",
+      "expected_answer": {
+        "answer": "167",
+        "source_section": "Requirement 1"
+      },
+      "relevant_document_ids": [
+        "cca2ddc28cac8e904136e4f8"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q044",
+      "category": "semantic_search",
+      "query": "How many potential shortage situations were reported to FDA in 2025?",
+      "expected_answer": {
+        "answer": "1424",
+        "source_section": "Requirement 1"
+      },
+      "relevant_document_ids": [
+        "cca2ddc28cac8e904136e4f8"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q045",
+      "category": "semantic_search",
+      "query": "How many submissions received expedited FDA review in 2025?",
+      "expected_answer": {
+        "answer": "224",
+        "source_section": "Requirement 5"
+      },
+      "relevant_document_ids": [
+        "cca2ddc28cac8e904136e4f8"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q046",
+      "category": "semantic_search",
+      "query": "How many inspections did FDA prioritize to address shortages in 2025?",
+      "expected_answer": {
+        "answer": "10",
+        "source_section": "Requirement 5"
+      },
+      "relevant_document_ids": [
+        "cca2ddc28cac8e904136e4f8"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q047",
+      "category": "semantic_search",
+      "query": "How many Form FDA 483s were provided to DSS in 2025?",
+      "expected_answer": {
+        "answer": "2590",
+        "source_section": "Requirement 4"
+      },
+      "relevant_document_ids": [
+        "cca2ddc28cac8e904136e4f8"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q048",
+      "category": "semantic_search",
+      "query": "How frequently did DSS contact DEA regarding potential shortages in 2025?",
+      "expected_answer": {
+        "answer": "30 occasions",
+        "source_section": "Requirement 6"
+      },
+      "relevant_document_ids": [
+        "cca2ddc28cac8e904136e4f8"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q049",
+      "category": "semantic_search",
+      "query": "Why are early manufacturing interruption notifications useful?",
+      "expected_answer": {
+        "answer": "They give FDA additional time to work with manufacturers to maintain treatment options and prevent shortages.",
+        "source_section": "Executive Summary"
+      },
+      "relevant_document_ids": [
+        "cca2ddc28cac8e904136e4f8"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q050",
+      "category": "semantic_search",
+      "query": "How can FDA address a shortage involving controlled substances?",
+      "expected_answer": {
+        "answer": "Coordinate with DEA to potentially increase a manufacturer's allocated quota.",
+        "source_section": "Requirement 6"
+      },
+      "relevant_document_ids": [
+        "cca2ddc28cac8e904136e4f8"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q051",
+      "category": "multi_step",
+      "query": "Find the company responsible for recall D-0022-2021 and its other recalls",
+      "expected_answer": {
+        "anchor_recall": "D-0022-2021",
+        "company": "4e Brands North America, Llc",
+        "other_recall_count": 9,
+        "other_recall_numbers": [
+          "D-0023-2021",
+          "D-0024-2021",
+          "D-0025-2021",
+          "D-0026-2021",
+          "D-0027-2021",
+          "D-0028-2021",
+          "D-0029-2021",
+          "D-0030-2021",
+          "D-0031-2021"
+        ]
+      },
+      "relevant_document_ids": [
+        "2377afdba326f7890a959dc1",
+        "255ad7de50be807b41a318cf",
+        "42fda824b7830698330f43f2",
+        "62aa84e92b22368f4a150d82",
+        "6b04a9b113dc254f0ef38676",
+        "9e4748a035234d5a24eb959d",
+        "a9f7f4cc5e7fac9af214b43f",
+        "af3b6f82519895c7b272bf2b",
+        "d1bc69049aa4ad0ac0e2da17",
+        "d66cb32f41553654a6cac1ba"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q052",
+      "category": "multi_step",
+      "query": "Find the company responsible for recall D-0096-2022 and its other recalls",
+      "expected_answer": {
+        "anchor_recall": "D-0096-2022",
+        "company": "A-S Medication Solutions LLC.",
+        "other_recall_count": 6,
+        "other_recall_numbers": [
+          "D-0358-2021",
+          "D-0839-2016",
+          "D-1108-2018",
+          "D-1109-2018",
+          "D-1110-2018",
+          "D-1111-2018"
+        ]
+      },
+      "relevant_document_ids": [
+        "2c97650d9638128651318fe4",
+        "90b4d21cd2f7fce1a8b125af",
+        "bdcba8915f352d164bdaa99c",
+        "c3e56952c0581544fec919d1",
+        "c6d05b59a8858aeb4ba3fb5b",
+        "cf051eb13b751bbf63122621",
+        "df51a0de5eb06b1e693a197c"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q053",
+      "category": "multi_step",
+      "query": "Find the company responsible for recall D-0548-2025 and its other recalls",
+      "expected_answer": {
+        "anchor_recall": "D-0548-2025",
+        "company": "A.P. Deauville, LLC",
+        "other_recall_count": 3,
+        "other_recall_numbers": [
+          "D-0549-2025",
+          "D-0550-2025",
+          "D-1337-2020"
+        ]
+      },
+      "relevant_document_ids": [
+        "81c5d7cad8ccc64f38af7df0",
+        "af454e5cd256e8f2fcd3111c",
+        "bd4c3db2948046bf2b3c275f",
+        "eb83b1e6cb89a75657e27618"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q054",
+      "category": "multi_step",
+      "query": "Find the company responsible for recall D-0645-2020 and its other recalls",
+      "expected_answer": {
+        "anchor_recall": "D-0645-2020",
+        "company": "AAA Pharmaceutical, Inc.",
+        "other_recall_count": 3,
+        "other_recall_numbers": [
+          "D-0646-2020",
+          "D-0868-2020",
+          "D-1585-2019"
+        ]
+      },
+      "relevant_document_ids": [
+        "53cd77a953a539c2223112e3",
+        "778f4cb0668a3ac2cd608a5e",
+        "a44acd8694cfb53a2a48b748",
+        "ee602467591e372233858d4c"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q055",
+      "category": "multi_step",
+      "query": "Find recalls and shortages for Etomidate Injection",
+      "expected_answer": {
+        "drug": "Etomidate Injection",
+        "recall_count": 3,
+        "shortage_count": 18,
+        "recall_document_ids": [
+          "05a96104988f3c701cdaa671",
+          "0d08508f630ca65df9469ca3",
+          "5289257d31dad0e4d5255746"
+        ],
+        "shortage_document_ids": [
+          "0174229f22ea52ba0f584d0f",
+          "020c7aa2d5599caf54e0f54d",
+          "2b47df9bee5a743f8765366b",
+          "3a7bc65536bccc5241ad0bf2",
+          "3f4456b145b016b322c7180a",
+          "44854612979837bff76bc0f5",
+          "4523525c17252a4962cd8b4a",
+          "45c5d51de335b1b7aa9eb72a",
+          "513a69e1c14801f69b12d231",
+          "633341e339854723d2eb4882",
+          "7c4421755181878cf6a6d41c",
+          "9c338063393a15e14fe8a5c2",
+          "9dce87e6c1d7f7c045155474",
+          "a4fff95243fb955101a4d1d9",
+          "bbe7d2eef01dc378c367e315",
+          "d2db3574c7a291ce720e5b3d",
+          "fad42539c64374635b5f39b4",
+          "ffebabf68452832b540edbbb"
+        ],
+        "expected_status": "completed"
+      },
+      "relevant_document_ids": [
+        "0174229f22ea52ba0f584d0f",
+        "020c7aa2d5599caf54e0f54d",
+        "05a96104988f3c701cdaa671",
+        "0d08508f630ca65df9469ca3",
+        "2b47df9bee5a743f8765366b",
+        "3a7bc65536bccc5241ad0bf2",
+        "3f4456b145b016b322c7180a",
+        "44854612979837bff76bc0f5",
+        "4523525c17252a4962cd8b4a",
+        "45c5d51de335b1b7aa9eb72a",
+        "513a69e1c14801f69b12d231",
+        "5289257d31dad0e4d5255746",
+        "633341e339854723d2eb4882",
+        "7c4421755181878cf6a6d41c",
+        "9c338063393a15e14fe8a5c2",
+        "9dce87e6c1d7f7c045155474",
+        "a4fff95243fb955101a4d1d9",
+        "bbe7d2eef01dc378c367e315",
+        "d2db3574c7a291ce720e5b3d",
+        "fad42539c64374635b5f39b4",
+        "ffebabf68452832b540edbbb"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q056",
+      "category": "multi_step",
+      "query": "Find recalls and shortages for Sodium Acetate Injection",
+      "expected_answer": {
+        "drug": "Sodium Acetate Injection",
+        "recall_count": 2,
+        "shortage_count": 15,
+        "recall_document_ids": [
+          "3104c9424bea6ee1b3c0aea4",
+          "567e9ae54c66e2bf3b9e3b64"
+        ],
+        "shortage_document_ids": [
+          "00a0df2564770733ffb43eb3",
+          "387f35d385704146ae9eaf4a",
+          "470caeec59a7c1edf7d6bd48",
+          "5d4496870d70e00b56f92d62",
+          "681e2bb9496e320312012bdd",
+          "7f3376fd1c617996037389a3",
+          "869215347de153afaa3a32db",
+          "a0c0bacf222c4344f8a091c4",
+          "b20680c7721d1196c6e8d693",
+          "b9e4e05931e3d3a81b5ba015",
+          "cfacba8d175d7da0c47f7980",
+          "e2d6fb669bed6e1f8b804889",
+          "e6ef608fbe34677eea3efbd2",
+          "ece4e59614996a645a1a78c6",
+          "fef6cce883a5ed00833937ff"
+        ],
+        "expected_status": "completed"
+      },
+      "relevant_document_ids": [
+        "00a0df2564770733ffb43eb3",
+        "3104c9424bea6ee1b3c0aea4",
+        "387f35d385704146ae9eaf4a",
+        "470caeec59a7c1edf7d6bd48",
+        "567e9ae54c66e2bf3b9e3b64",
+        "5d4496870d70e00b56f92d62",
+        "681e2bb9496e320312012bdd",
+        "7f3376fd1c617996037389a3",
+        "869215347de153afaa3a32db",
+        "a0c0bacf222c4344f8a091c4",
+        "b20680c7721d1196c6e8d693",
+        "b9e4e05931e3d3a81b5ba015",
+        "cfacba8d175d7da0c47f7980",
+        "e2d6fb669bed6e1f8b804889",
+        "e6ef608fbe34677eea3efbd2",
+        "ece4e59614996a645a1a78c6",
+        "fef6cce883a5ed00833937ff"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q057",
+      "category": "multi_step",
+      "query": "Find recalls and shortages for Ropivacaine Hydrochloride Injection",
+      "expected_answer": {
+        "drug": "Ropivacaine Hydrochloride Injection",
+        "recall_count": 4,
+        "shortage_count": 49,
+        "recall_document_ids": [
+          "1cb7e10c02d787db4f7677c4",
+          "2b84a1e82686380d035ff3e6",
+          "3749ce222792cc22f7b18b81",
+          "5001a502ac9f07765fa26da8"
+        ],
+        "shortage_document_ids": [
+          "01cdb108ab14b03def947656",
+          "03e0727c3b065885db766198",
+          "0a6801bca6518ae2e3350fc4",
+          "0bd04cf0f3d41da0309b750d",
+          "0be9aa697cfe868a07e4f964",
+          "10edd33397818d148f83d57d",
+          "13fb67e77d531ba32af684d7",
+          "1557e24239ef406af5495883",
+          "15b9d0daa087457538af9177",
+          "16d51d94d4af9f6a442def95",
+          "1b768b2c2ef100f71e596ad3",
+          "23704bcdaf2edac6b72a213f",
+          "32f33124e5a7bb822f6a5544",
+          "349d51c54ae3fe1c20a3537f",
+          "4039f3def3a28590754855ce",
+          "4b38de65f39670b62c55b5b4",
+          "4b6e2b3d2b56103438751a3f",
+          "50889655c86ab378954ffd58",
+          "5104a5b81c4b7b323c757a63",
+          "520064912fca71d4f9bed454",
+          "5d9a4e005d872f01bbd418e5",
+          "5e02247613cd8690e78c83a4",
+          "648260e9e80aa56038691cd9",
+          "69abecd4622d087bc71d9beb",
+          "6d70e62965f5bb708433613b",
+          "75404dc2c219bc8a25142fba",
+          "77896384e7fb5721d53c607c",
+          "782af722a98919fb9d918f51",
+          "838398bc0183bcbe64a8b56d",
+          "9713f05197735f055706e61b",
+          "9764eebcc89d80f5f4d4ef37",
+          "987af6684608b89a6b5c699d",
+          "9f0a32d19daad7c38c652252",
+          "a0824b66d3b51669b192c197",
+          "a17a1a7ece05829523741c26",
+          "bcd5016c80f22f3bb74c0060",
+          "cc4501714237f52c29c7441d",
+          "ce31c27f2869802e05955ae2",
+          "cec3c0457f23ed6db3eacc0c",
+          "d140e02f7624a685e0501dfd",
+          "d54ca137bd63c2d26e2f7210",
+          "da8b2ddf9c3ac1f0f443fd2c",
+          "dea9ebd47becbe84bbc1feed",
+          "debf570248626071677331ef",
+          "e292d6fbb7ca7e7ebef94041",
+          "e2b25d3f90908ffa2523baac",
+          "eb28da55c0c49e819382e1a1",
+          "ec9b7594906b4f4933ef279a",
+          "f70569177ac9b515c3dd4664"
+        ],
+        "expected_status": "completed"
+      },
+      "relevant_document_ids": [
+        "01cdb108ab14b03def947656",
+        "03e0727c3b065885db766198",
+        "0a6801bca6518ae2e3350fc4",
+        "0bd04cf0f3d41da0309b750d",
+        "0be9aa697cfe868a07e4f964",
+        "10edd33397818d148f83d57d",
+        "13fb67e77d531ba32af684d7",
+        "1557e24239ef406af5495883",
+        "15b9d0daa087457538af9177",
+        "16d51d94d4af9f6a442def95",
+        "1b768b2c2ef100f71e596ad3",
+        "1cb7e10c02d787db4f7677c4",
+        "23704bcdaf2edac6b72a213f",
+        "2b84a1e82686380d035ff3e6",
+        "32f33124e5a7bb822f6a5544",
+        "349d51c54ae3fe1c20a3537f",
+        "3749ce222792cc22f7b18b81",
+        "4039f3def3a28590754855ce",
+        "4b38de65f39670b62c55b5b4",
+        "4b6e2b3d2b56103438751a3f",
+        "5001a502ac9f07765fa26da8",
+        "50889655c86ab378954ffd58",
+        "5104a5b81c4b7b323c757a63",
+        "520064912fca71d4f9bed454",
+        "5d9a4e005d872f01bbd418e5",
+        "5e02247613cd8690e78c83a4",
+        "648260e9e80aa56038691cd9",
+        "69abecd4622d087bc71d9beb",
+        "6d70e62965f5bb708433613b",
+        "75404dc2c219bc8a25142fba",
+        "77896384e7fb5721d53c607c",
+        "782af722a98919fb9d918f51",
+        "838398bc0183bcbe64a8b56d",
+        "9713f05197735f055706e61b",
+        "9764eebcc89d80f5f4d4ef37",
+        "987af6684608b89a6b5c699d",
+        "9f0a32d19daad7c38c652252",
+        "a0824b66d3b51669b192c197",
+        "a17a1a7ece05829523741c26",
+        "bcd5016c80f22f3bb74c0060",
+        "cc4501714237f52c29c7441d",
+        "ce31c27f2869802e05955ae2",
+        "cec3c0457f23ed6db3eacc0c",
+        "d140e02f7624a685e0501dfd",
+        "d54ca137bd63c2d26e2f7210",
+        "da8b2ddf9c3ac1f0f443fd2c",
+        "dea9ebd47becbe84bbc1feed",
+        "debf570248626071677331ef",
+        "e292d6fbb7ca7e7ebef94041",
+        "e2b25d3f90908ffa2523baac",
+        "eb28da55c0c49e819382e1a1",
+        "ec9b7594906b4f4933ef279a",
+        "f70569177ac9b515c3dd4664"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q058",
+      "category": "multi_step",
+      "query": "Find recalls and shortages for Warfarin Sodium Tablet",
+      "expected_answer": {
+        "drug": "Warfarin Sodium Tablet",
+        "recall_count": 2,
+        "shortage_count": 25,
+        "recall_document_ids": [
+          "3c76f273343e8b45412fcb9e",
+          "4b5059becc8504774420c039"
+        ],
+        "shortage_document_ids": [
+          "01a737921c362d4bf0578041",
+          "0a6ce4d92c3a09d364db3175",
+          "150f802bd66637a2a7128ad0",
+          "1ffaba23648621e40695d1ad",
+          "2ec5ad6bca90e5c0668ca5f4",
+          "32e7d8f7569e4e4d3019bb7a",
+          "3d837b71be78a307d38ca2de",
+          "4119dd95ec9e919a346501c4",
+          "7d342726df4d434a4fccda07",
+          "802a973e0d133f85fa654619",
+          "8451307928c2c8bf146e3f19",
+          "846b7d25bda1d2a398ffc6db",
+          "8481b2fbab50159af630bdfe",
+          "84b3e0954309dd7d4c706b2f",
+          "84d24522ead08982ced0f558",
+          "9c8b3d8a76dcbef62af85853",
+          "a2f9b44323f82a8a94884e31",
+          "a3a45218b208047f09d2a658",
+          "a8ce45e4b2f97a3998304df0",
+          "b93bb891ac1e47705c8dd318",
+          "bd022b69022b0980326961a9",
+          "dd37e375a8a7747576f2efe7",
+          "efb1b8453cb07e9831e64d07",
+          "f33b71aa7830eac8beaa897c",
+          "fd91cafa11a404aac9639b1c"
+        ],
+        "expected_status": "completed"
+      },
+      "relevant_document_ids": [
+        "01a737921c362d4bf0578041",
+        "0a6ce4d92c3a09d364db3175",
+        "150f802bd66637a2a7128ad0",
+        "1ffaba23648621e40695d1ad",
+        "2ec5ad6bca90e5c0668ca5f4",
+        "32e7d8f7569e4e4d3019bb7a",
+        "3c76f273343e8b45412fcb9e",
+        "3d837b71be78a307d38ca2de",
+        "4119dd95ec9e919a346501c4",
+        "4b5059becc8504774420c039",
+        "7d342726df4d434a4fccda07",
+        "802a973e0d133f85fa654619",
+        "8451307928c2c8bf146e3f19",
+        "846b7d25bda1d2a398ffc6db",
+        "8481b2fbab50159af630bdfe",
+        "84b3e0954309dd7d4c706b2f",
+        "84d24522ead08982ced0f558",
+        "9c8b3d8a76dcbef62af85853",
+        "a2f9b44323f82a8a94884e31",
+        "a3a45218b208047f09d2a658",
+        "a8ce45e4b2f97a3998304df0",
+        "b93bb891ac1e47705c8dd318",
+        "bd022b69022b0980326961a9",
+        "dd37e375a8a7747576f2efe7",
+        "efb1b8453cb07e9831e64d07",
+        "f33b71aa7830eac8beaa897c",
+        "fd91cafa11a404aac9639b1c"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q059",
+      "category": "multi_step",
+      "query": "Find recalls and shortages for Bumetanide Injection",
+      "expected_answer": {
+        "drug": "Bumetanide Injection",
+        "recall_count": 0,
+        "shortage_count": 12,
+        "recall_document_ids": [],
+        "shortage_document_ids": [
+          "02a417b6c83b190828de7aaa",
+          "1bc36c0c108a6ed687f4a14a",
+          "1f2156f53dcedce7c7bbd488",
+          "24c8ea58a87922b358a8c380",
+          "25d08f7e2ae9e18d31eef004",
+          "899f21072e914353dc95dd21",
+          "8ed6220809c117d3851a6738",
+          "99e16ab417a0fe4010464e8e",
+          "bb3cd4126d00d17f0a211a87",
+          "e1883c60093cc305a0d09bf8",
+          "f75c84a948d200750f979d05",
+          "fc1a217f282fd03bf4e56774"
+        ],
+        "expected_status": "partial"
+      },
+      "relevant_document_ids": [
+        "02a417b6c83b190828de7aaa",
+        "1bc36c0c108a6ed687f4a14a",
+        "1f2156f53dcedce7c7bbd488",
+        "24c8ea58a87922b358a8c380",
+        "25d08f7e2ae9e18d31eef004",
+        "899f21072e914353dc95dd21",
+        "8ed6220809c117d3851a6738",
+        "99e16ab417a0fe4010464e8e",
+        "bb3cd4126d00d17f0a211a87",
+        "e1883c60093cc305a0d09bf8",
+        "f75c84a948d200750f979d05",
+        "fc1a217f282fd03bf4e56774"
+      ],
+      "review_required": true
+    },
+    {
+      "id": "Q060",
+      "category": "multi_step",
+      "query": "Find recalls and shortages for Everolimus Tablet",
+      "expected_answer": {
+        "drug": "Everolimus Tablet",
+        "recall_count": 0,
+        "shortage_count": 12,
+        "recall_document_ids": [],
+        "shortage_document_ids": [
+          "024b077fddf82746c9f9ab9d",
+          "143e9a60b1cb70eb11fb0518",
+          "1da85bfdf20faad1d02b70af",
+          "262535489a74b2fd1229604e",
+          "457d5e4ef34a074f282738a6",
+          "5f38dda966b734cda416cd14",
+          "6c342fd85fb08520ffb03181",
+          "807b4b1caa52b29d2c7433b8",
+          "8808557e20cbf822b99859e1",
+          "89c0433958c6e06eedff71de",
+          "c9134cb3c68787aa829a3734",
+          "e9444cc6d0f2aa05efcdcf4e"
+        ],
+        "expected_status": "partial"
+      },
+      "relevant_document_ids": [
+        "024b077fddf82746c9f9ab9d",
+        "143e9a60b1cb70eb11fb0518",
+        "1da85bfdf20faad1d02b70af",
+        "262535489a74b2fd1229604e",
+        "457d5e4ef34a074f282738a6",
+        "5f38dda966b734cda416cd14",
+        "6c342fd85fb08520ffb03181",
+        "807b4b1caa52b29d2c7433b8",
+        "8808557e20cbf822b99859e1",
+        "89c0433958c6e06eedff71de",
+        "c9134cb3c68787aa829a3734",
+        "e9444cc6d0f2aa05efcdcf4e"
+      ],
+      "review_required": true
+    }
+  ],
+  "revision_history": [
+    {
+      "query_id": "Q040",
+      "previous_query": "Explain the rules of basketball",
+      "replacement_query": "How do solar eclipses occur?",
+      "reason": "Exact overlap with intent training data",
+      "changed_before_evaluation": true
+    }
+  ],
+  "reference_corrections": [
+    {
+      "query_id": "Q029",
+      "drug": "Omeprazole",
+      "old_count": 19,
+      "new_count": 7,
+      "removed_ids": [
+        "02b651a7d15a99944fbfb1b6",
+        "0b051d18be12ebf44a3a7dc7",
+        "2d7c71546a407193722affd2",
+        "82534225472b3e9407428cf4",
+        "8ed5c30341d156dbbabd07b3",
+        "9cfcfb3581a72e0ba6ccff6b",
+        "b0d4e1b49afcb911da1a1069",
+        "b24f79c7de0179bcf97fee9a",
+        "b50af1ccb7f51dd245a3ee1e",
+        "b9712017131571269c4eaf06",
+        "dd446469cddb43c31ca28bce",
+        "e4efca9a748b7497297d4115"
+      ],
+      "added_ids": [],
+      "reason": "Whole-word drug matching"
+    }
+  ],
+  "reference_matching_policy": {
+    "temporal": "Whole-word product description matching with inclusive publication-year bounds",
+    "shortage_ndc": "Exact top-level package NDC",
+    "company": "Normalized exact recalling firm",
+    "drug_recall": "Exact generic name or bounded product description phrase",
+    "drug_shortage": "Normalized exact generic name",
+    "negative_cases": "Absence within the local corpus"
+  }
+}

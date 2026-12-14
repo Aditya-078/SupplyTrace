@@ -1,0 +1,61 @@
+{
+  "reviewed_at": "2026-12-13T12:24:06.689591+00:00",
+  "review_method": "AI-assisted source review and automated validation against original FDA records",
+  "pipeline_predictions_used": false,
+  "automated_audit_passed": true,
+  "independent_human_annotation_completed": false,
+  "exact_training_overlaps": 0,
+  "similar_query_decisions": [
+    {
+      "query_id": "Q011",
+      "similarity": 0.9762,
+      "decision": "retain",
+      "reason": "Different factual target; familiar linguistic template"
+    },
+    {
+      "query_id": "Q015",
+      "similarity": 0.9286,
+      "decision": "retain",
+      "reason": "Different factual target; familiar linguistic template"
+    },
+    {
+      "query_id": "Q019",
+      "similarity": 0.9157,
+      "decision": "retain",
+      "reason": "Different factual target; familiar linguistic template"
+    }
+  ],
+  "reference_corrections": [
+    {
+      "query_id": "Q029",
+      "drug": "Omeprazole",
+      "old_count": 19,
+      "new_count": 7,
+      "removed_ids": [
+        "02b651a7d15a99944fbfb1b6",
+        "0b051d18be12ebf44a3a7dc7",
+        "2d7c71546a407193722affd2",
+        "82534225472b3e9407428cf4",
+        "8ed5c30341d156dbbabd07b3",
+        "9cfcfb3581a72e0ba6ccff6b",
+        "b0d4e1b49afcb911da1a1069",
+        "b24f79c7de0179bcf97fee9a",
+        "b50af1ccb7f51dd245a3ee1e",
+        "b9712017131571269c4eaf06",
+        "dd446469cddb43c31ca28bce",
+        "e4efca9a748b7497297d4115"
+      ],
+      "added_ids": [],
+      "reason": "Whole-word drug matching"
+    }
+  ],
+  "limitations": [
+    "Relevance is defined by documented matching rules.",
+    "Reference completeness is corpus-relative.",
+    "Drug synonyms and aliases are not exhaustive.",
+    "Semantic questions share one regulatory report.",
+    "Temporal reference sets can exceed retrieval depth.",
+    "Contradiction tests are separate development tests.",
+    "No independent human expert annotation was performed."
+  ]
+}

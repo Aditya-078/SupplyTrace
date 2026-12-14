@@ -1,0 +1,23 @@
+{
+  "benchmark_file": "data\\evaluation\\benchmark.json",
+  "benchmark_sha256": "97a816d2b815c2272306635337416fdb99d7f11d10ed13664e9445d11a6ceec4",
+  "corpus_content_sha256": "193065980e6055e8569b25acc1f7ca90d824704a5cd0d0750af020612167d0b5",
+  "corpus_documents": 19801,
+  "frozen_at": "2026-12-13T12:24:06.689591+00:00",
+  "total_queries": 60,
+  "reference_occurrences": 499,
+  "unique_reference_documents": 488,
+  "category_distribution": {
+    "exact_lookup": 10,
+    "relationship_search": 10,
+    "temporal_search": 10,
+    "insufficient_evidence": 5,
+    "unsupported": 5,
+    "semantic_search": 10,
+    "multi_step": 10
+  },
+  "exact_training_overlaps": 0,
+  "similar_queries_retained": 3,
+  "audit_passed": true,
+  "review_file": "data\\evaluation\\reference_review.json"
+}

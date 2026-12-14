@@ -1,3 +1,4 @@
+from src.ui.master_dashboard import render_master_dashboard
 from src.ui.evaluation import render_evaluation_dashboard
 import sqlite3
 import streamlit as st
@@ -71,6 +72,7 @@ with st.sidebar:
     page = st.radio(
         "WORKSPACE",
         [
+            "Master Research Dashboard",
             "Investigation",
             "Document Management",
             "Retrieval Laboratory",
@@ -123,7 +125,11 @@ st.divider()
 # Investigation workspace
 # --------------------------------------------------
 
-if page == "Investigation":
+if page == "Master Research Dashboard":
+
+    render_master_dashboard(load_pipeline)
+
+elif page == "Investigation":
 
     if st.session_state.get("index_update_pending"):
 
